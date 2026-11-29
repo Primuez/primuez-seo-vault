@@ -2809,20 +2809,35 @@
   {
     "keyword": "n8n workflow testing automated regression tests and mocking",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-11-29T00:00:41.349Z",
+    "filePath": "portfolio/2026-11-29-n8n-workflow-testing-automated-regression-tests-and-mocking.md",
+    "wordCount": 928,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "integrate deepseek and claude models in production n8n workflows",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-11-29T00:01:10.821Z",
+    "filePath": "portfolio/2026-11-29-integrate-deepseek-and-claude-models-in-production-n8n-workflows.md",
+    "wordCount": 1030,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "automated lead qualification scoring engine with n8n and llms",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-11-29T00:01:39.151Z",
+    "filePath": "portfolio/2026-11-29-automated-lead-qualification-scoring-engine-with-n8n-and-llms.md",
+    "wordCount": 857,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "build custom rag knowledge base with hybrid bm25 and vector search",
