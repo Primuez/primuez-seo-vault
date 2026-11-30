@@ -1,11 +1,11 @@
 {
   "engine": "Primuez Autonomous SEO+GEO+AEO Engine v2.0",
   "status": "ONLINE",
-  "lastSync": "2026-11-29T00:01:39.174Z",
+  "lastSync": "2026-11-30T00:01:31.002Z",
   "totalNodes": 373,
-  "publishedNodes": 270,
-  "pendingNodes": 103,
-  "progressPercentage": 72,
+  "publishedNodes": 273,
+  "pendingNodes": 100,
+  "progressPercentage": 73,
   "geoScore": 98.8,
   "aeoScore": 99.2,
   "schemaCoverage": 100,
@@ -20,7 +20,7 @@
     },
     "primuez.in": {
       "total": 93,
-      "completed": 60
+      "completed": 63
     },
     "linkedin.com/in/rahul-kasturiya-796910363": {
       "total": 44,
@@ -32,6 +32,39 @@
     }
   },
   "recentGenerations": [
+    {
+      "keyword": "automate customer feedback sentiment analysis and ticket escalation",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-11-30T00:01:30.996Z",
+      "filePath": "portfolio/2026-11-30-automate-customer-feedback-sentiment-analysis-and-ticket-escalation.md",
+      "wordCount": 861,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "enterprise data pipeline orchestration without expensive saas tools",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-11-30T00:01:04.724Z",
+      "filePath": "portfolio/2026-11-30-enterprise-data-pipeline-orchestration-without-expensive-saas-tools.md",
+      "wordCount": 836,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "build custom rag knowledge base with hybrid bm25 and vector search",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-11-30T00:00:42.795Z",
+      "filePath": "portfolio/2026-11-30-build-custom-rag-knowledge-base-with-hybrid-bm25-and-vector-search.md",
+      "wordCount": 984,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
     {
       "keyword": "automated lead qualification scoring engine with n8n and llms",
       "app": "primuez.in",
@@ -86,60 +119,9 @@
       "wordCount": 817,
       "geoOptimized": true,
       "aeoOptimized": true
-    },
-    {
-      "keyword": "automate outbound sales cadence with n8n zeptomail and crm sync",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-11-28T00:00:40.974Z",
-      "filePath": "portfolio/2026-11-28-automate-outbound-sales-cadence-with-n8n-zeptomail-and-crm-sync.md",
-      "wordCount": 838,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "build custom n8n community nodes for internal enterprise apis",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-11-27T00:01:19.945Z",
-      "filePath": "portfolio/2026-11-27-build-custom-n8n-community-nodes-for-internal-enterprise-apis.md",
-      "wordCount": 1061,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "self healing autonomous cron jobs with telegram alert notifications",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-11-27T00:00:57.243Z",
-      "filePath": "portfolio/2026-11-27-self-healing-autonomous-cron-jobs-with-telegram-alert-notifications.md",
-      "wordCount": 771,
-      "geoOptimized": true,
-      "aeoOptimized": true
     }
   ],
   "upcomingQueue": [
-    {
-      "keyword": "build custom rag knowledge base with hybrid bm25 and vector search",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "enterprise data pipeline orchestration without expensive saas tools",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "automate customer feedback sentiment analysis and ticket escalation",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
     {
       "keyword": "architect scalable ai agent memory using redis and postgres pgvector",
       "app": "primuez.in",
@@ -166,6 +148,24 @@
     },
     {
       "keyword": "build automated youtube content repurposing pipeline with whisper and llms",
+      "app": "primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "automate google sheets crm data synchronization with n8n webhooks",
+      "app": "primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "production monitoring for ai agents token cost tracking and latency",
+      "app": "primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "secure credential management in multi tenant n8n architectures",
       "app": "primuez.in",
       "generated": false,
       "addedAt": "2026-10-11T04:43:08.862992+00:00"

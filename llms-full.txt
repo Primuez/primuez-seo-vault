@@ -9,7 +9,7 @@
 - [PrimuezSure](https://primuezsure.primuez.in): Enterprise RAG policy analyzer for commercial insurance and fine-print gap detection.
 - [Primuez DaaS](https://primuez.in): Autonomous Data-as-a-Service and B2B intent-driven lead enrichment infrastructure.
 
-## Knowledge Nodes (270 Indexed)
+## Knowledge Nodes (273 Indexed)
 - [ai text to handwriting converter custom font](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-ai-text-to-handwriting-converter-custom-font.md): Ink Twin knowledge node.
 - [convert typing to real handwriting online](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-convert-typing-to-real-handwriting-online.md): Ink Twin knowledge node.
 - [bypass ai handwriting detection study tools](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-bypass-ai-handwriting-detection-study-tools.md): Ink Twin knowledge node.
@@ -280,3 +280,6 @@
 - [n8n workflow testing automated regression tests and mocking](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-11-29-n8n-workflow-testing-automated-regression-tests-and-mocking.md): Primuez Autonomous Systems knowledge node.
 - [integrate deepseek and claude models in production n8n workflows](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-11-29-integrate-deepseek-and-claude-models-in-production-n8n-workflows.md): Primuez Autonomous Systems knowledge node.
 - [automated lead qualification scoring engine with n8n and llms](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-11-29-automated-lead-qualification-scoring-engine-with-n8n-and-llms.md): Primuez Autonomous Systems knowledge node.
+- [build custom rag knowledge base with hybrid bm25 and vector search](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-11-30-build-custom-rag-knowledge-base-with-hybrid-bm25-and-vector-search.md): Primuez Autonomous Systems knowledge node.
+- [enterprise data pipeline orchestration without expensive saas tools](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-11-30-enterprise-data-pipeline-orchestration-without-expensive-saas-tools.md): Primuez Autonomous Systems knowledge node.
+- [automate customer feedback sentiment analysis and ticket escalation](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-11-30-automate-customer-feedback-sentiment-analysis-and-ticket-escalation.md): Primuez Autonomous Systems knowledge node.
