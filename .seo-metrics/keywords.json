@@ -2875,20 +2875,35 @@
   {
     "keyword": "architect scalable ai agent memory using redis and postgres pgvector",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-01T00:00:37.585Z",
+    "filePath": "portfolio/2026-12-01-architect-scalable-ai-agent-memory-using-redis-and-postgres-pgvector.md",
+    "wordCount": 1060,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "build autonomous bug triaging and github issue routing agents",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-01T00:01:00.944Z",
+    "filePath": "portfolio/2026-12-01-build-autonomous-bug-triaging-and-github-issue-routing-agents.md",
+    "wordCount": 839,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "zero token native bash script cron jobs for infrastructure maintenance",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-01T00:01:21.321Z",
+    "filePath": "portfolio/2026-12-01-zero-token-native-bash-script-cron-jobs-for-infrastructure-maintenance.md",
+    "wordCount": 950,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "optimize n8n execution performance and prevent memory leaks",

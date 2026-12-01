@@ -1,11 +1,11 @@
 {
   "engine": "Primuez Autonomous SEO+GEO+AEO Engine v2.0",
   "status": "ONLINE",
-  "lastSync": "2026-11-30T00:01:31.002Z",
+  "lastSync": "2026-12-01T00:01:21.325Z",
   "totalNodes": 373,
-  "publishedNodes": 273,
-  "pendingNodes": 100,
-  "progressPercentage": 73,
+  "publishedNodes": 276,
+  "pendingNodes": 97,
+  "progressPercentage": 74,
   "geoScore": 98.8,
   "aeoScore": 99.2,
   "schemaCoverage": 100,
@@ -20,7 +20,7 @@
     },
     "primuez.in": {
       "total": 93,
-      "completed": 63
+      "completed": 66
     },
     "linkedin.com/in/rahul-kasturiya-796910363": {
       "total": 44,
@@ -32,6 +32,39 @@
     }
   },
   "recentGenerations": [
+    {
+      "keyword": "zero token native bash script cron jobs for infrastructure maintenance",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-01T00:01:21.321Z",
+      "filePath": "portfolio/2026-12-01-zero-token-native-bash-script-cron-jobs-for-infrastructure-maintenance.md",
+      "wordCount": 950,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "build autonomous bug triaging and github issue routing agents",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-01T00:01:00.944Z",
+      "filePath": "portfolio/2026-12-01-build-autonomous-bug-triaging-and-github-issue-routing-agents.md",
+      "wordCount": 839,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "architect scalable ai agent memory using redis and postgres pgvector",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-01T00:00:37.585Z",
+      "filePath": "portfolio/2026-12-01-architect-scalable-ai-agent-memory-using-redis-and-postgres-pgvector.md",
+      "wordCount": 1060,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
     {
       "keyword": "automate customer feedback sentiment analysis and ticket escalation",
       "app": "primuez.in",
@@ -86,60 +119,9 @@
       "wordCount": 1030,
       "geoOptimized": true,
       "aeoOptimized": true
-    },
-    {
-      "keyword": "n8n workflow testing automated regression tests and mocking",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-11-29T00:00:41.349Z",
-      "filePath": "portfolio/2026-11-29-n8n-workflow-testing-automated-regression-tests-and-mocking.md",
-      "wordCount": 928,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "build autonomous research agents that synthesize multi source data",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-11-28T00:01:32.249Z",
-      "filePath": "portfolio/2026-11-28-build-autonomous-research-agents-that-synthesize-multi-source-data.md",
-      "wordCount": 774,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "fine tune small language models for deterministic function calling",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-11-28T00:01:07.928Z",
-      "filePath": "portfolio/2026-11-28-fine-tune-small-language-models-for-deterministic-function-calling.md",
-      "wordCount": 817,
-      "geoOptimized": true,
-      "aeoOptimized": true
     }
   ],
   "upcomingQueue": [
-    {
-      "keyword": "architect scalable ai agent memory using redis and postgres pgvector",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "build autonomous bug triaging and github issue routing agents",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "zero token native bash script cron jobs for infrastructure maintenance",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
     {
       "keyword": "optimize n8n execution performance and prevent memory leaks",
       "app": "primuez.in",
@@ -166,6 +148,24 @@
     },
     {
       "keyword": "secure credential management in multi tenant n8n architectures",
+      "app": "primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "build autonomous cold outreach verification with zero bounce api",
+      "app": "primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "automate contract generation and e signature collection using n8n",
+      "app": "primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "implement guardrails and hallucination checks in production llm pipelines",
       "app": "primuez.in",
       "generated": false,
       "addedAt": "2026-10-11T04:43:08.862992+00:00"
