@@ -1,11 +1,11 @@
 {
   "engine": "Primuez Autonomous SEO+GEO+AEO Engine v2.0",
   "status": "ONLINE",
-  "lastSync": "2026-12-01T00:01:21.325Z",
+  "lastSync": "2026-12-02T00:01:57.384Z",
   "totalNodes": 373,
-  "publishedNodes": 276,
-  "pendingNodes": 97,
-  "progressPercentage": 74,
+  "publishedNodes": 279,
+  "pendingNodes": 94,
+  "progressPercentage": 75,
   "geoScore": 98.8,
   "aeoScore": 99.2,
   "schemaCoverage": 100,
@@ -20,7 +20,7 @@
     },
     "primuez.in": {
       "total": 93,
-      "completed": 66
+      "completed": 69
     },
     "linkedin.com/in/rahul-kasturiya-796910363": {
       "total": 44,
@@ -32,6 +32,39 @@
     }
   },
   "recentGenerations": [
+    {
+      "keyword": "automate google sheets crm data synchronization with n8n webhooks",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-02T00:01:57.379Z",
+      "filePath": "portfolio/2026-12-02-automate-google-sheets-crm-data-synchronization-with-n8n-webhooks.md",
+      "wordCount": 1012,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "build automated youtube content repurposing pipeline with whisper and llms",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-02T00:01:12.691Z",
+      "filePath": "portfolio/2026-12-02-build-automated-youtube-content-repurposing-pipeline-with-whisper-and-llms.md",
+      "wordCount": 678,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "optimize n8n execution performance and prevent memory leaks",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-02T00:00:46.830Z",
+      "filePath": "portfolio/2026-12-02-optimize-n8n-execution-performance-and-prevent-memory-leaks.md",
+      "wordCount": 749,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
     {
       "keyword": "zero token native bash script cron jobs for infrastructure maintenance",
       "app": "primuez.in",
@@ -86,60 +119,9 @@
       "wordCount": 836,
       "geoOptimized": true,
       "aeoOptimized": true
-    },
-    {
-      "keyword": "build custom rag knowledge base with hybrid bm25 and vector search",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-11-30T00:00:42.795Z",
-      "filePath": "portfolio/2026-11-30-build-custom-rag-knowledge-base-with-hybrid-bm25-and-vector-search.md",
-      "wordCount": 984,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "automated lead qualification scoring engine with n8n and llms",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-11-29T00:01:39.151Z",
-      "filePath": "portfolio/2026-11-29-automated-lead-qualification-scoring-engine-with-n8n-and-llms.md",
-      "wordCount": 857,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "integrate deepseek and claude models in production n8n workflows",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-11-29T00:01:10.821Z",
-      "filePath": "portfolio/2026-11-29-integrate-deepseek-and-claude-models-in-production-n8n-workflows.md",
-      "wordCount": 1030,
-      "geoOptimized": true,
-      "aeoOptimized": true
     }
   ],
   "upcomingQueue": [
-    {
-      "keyword": "optimize n8n execution performance and prevent memory leaks",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "build automated youtube content repurposing pipeline with whisper and llms",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "automate google sheets crm data synchronization with n8n webhooks",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
     {
       "keyword": "production monitoring for ai agents token cost tracking and latency",
       "app": "primuez.in",
@@ -166,6 +148,24 @@
     },
     {
       "keyword": "implement guardrails and hallucination checks in production llm pipelines",
+      "app": "primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "build automated competitor price monitoring and repricing engine",
+      "app": "primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "n8n enterprise rbac role based access control and audit logging",
+      "app": "primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "deploy autonomous voice ai agents with webhooks and speech models",
       "app": "primuez.in",
       "generated": false,
       "addedAt": "2026-10-11T04:43:08.862992+00:00"

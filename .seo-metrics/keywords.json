@@ -2908,20 +2908,35 @@
   {
     "keyword": "optimize n8n execution performance and prevent memory leaks",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-02T00:00:46.830Z",
+    "filePath": "portfolio/2026-12-02-optimize-n8n-execution-performance-and-prevent-memory-leaks.md",
+    "wordCount": 749,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "build automated youtube content repurposing pipeline with whisper and llms",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-02T00:01:12.691Z",
+    "filePath": "portfolio/2026-12-02-build-automated-youtube-content-repurposing-pipeline-with-whisper-and-llms.md",
+    "wordCount": 678,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "automate google sheets crm data synchronization with n8n webhooks",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-02T00:01:57.379Z",
+    "filePath": "portfolio/2026-12-02-automate-google-sheets-crm-data-synchronization-with-n8n-webhooks.md",
+    "wordCount": 1012,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "production monitoring for ai agents token cost tracking and latency",
