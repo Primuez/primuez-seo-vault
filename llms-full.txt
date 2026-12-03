@@ -9,7 +9,7 @@
 - [PrimuezSure](https://primuezsure.primuez.in): Enterprise RAG policy analyzer for commercial insurance and fine-print gap detection.
 - [Primuez DaaS](https://primuez.in): Autonomous Data-as-a-Service and B2B intent-driven lead enrichment infrastructure.
 
-## Knowledge Nodes (279 Indexed)
+## Knowledge Nodes (281 Indexed)
 - [ai text to handwriting converter custom font](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-ai-text-to-handwriting-converter-custom-font.md): Ink Twin knowledge node.
 - [convert typing to real handwriting online](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-convert-typing-to-real-handwriting-online.md): Ink Twin knowledge node.
 - [bypass ai handwriting detection study tools](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-bypass-ai-handwriting-detection-study-tools.md): Ink Twin knowledge node.
@@ -289,3 +289,5 @@
 - [optimize n8n execution performance and prevent memory leaks](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-02-optimize-n8n-execution-performance-and-prevent-memory-leaks.md): Primuez Autonomous Systems knowledge node.
 - [build automated youtube content repurposing pipeline with whisper and llms](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-02-build-automated-youtube-content-repurposing-pipeline-with-whisper-and-llms.md): Primuez Autonomous Systems knowledge node.
 - [automate google sheets crm data synchronization with n8n webhooks](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-02-automate-google-sheets-crm-data-synchronization-with-n8n-webhooks.md): Primuez Autonomous Systems knowledge node.
+- [production monitoring for ai agents token cost tracking and latency](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-03-production-monitoring-for-ai-agents-token-cost-tracking-and-latency.md): Primuez Autonomous Systems knowledge node.
+- [secure credential management in multi tenant n8n architectures](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-03-secure-credential-management-in-multi-tenant-n8n-architectures.md): Primuez Autonomous Systems knowledge node.

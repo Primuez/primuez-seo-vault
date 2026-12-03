@@ -2941,14 +2941,24 @@
   {
     "keyword": "production monitoring for ai agents token cost tracking and latency",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-03T00:00:53.500Z",
+    "filePath": "portfolio/2026-12-03-production-monitoring-for-ai-agents-token-cost-tracking-and-latency.md",
+    "wordCount": 851,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "secure credential management in multi tenant n8n architectures",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-03T00:01:17.276Z",
+    "filePath": "portfolio/2026-12-03-secure-credential-management-in-multi-tenant-n8n-architectures.md",
+    "wordCount": 764,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "build autonomous cold outreach verification with zero bounce api",
