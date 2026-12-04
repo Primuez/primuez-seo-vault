@@ -2963,20 +2963,35 @@
   {
     "keyword": "build autonomous cold outreach verification with zero bounce api",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-04T00:00:45.863Z",
+    "filePath": "portfolio/2026-12-04-build-autonomous-cold-outreach-verification-with-zero-bounce-api.md",
+    "wordCount": 667,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "automate contract generation and e signature collection using n8n",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-04T00:01:42.079Z",
+    "filePath": "portfolio/2026-12-04-automate-contract-generation-and-e-signature-collection-using-n8n.md",
+    "wordCount": 661,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "implement guardrails and hallucination checks in production llm pipelines",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-04T00:02:33.297Z",
+    "filePath": "portfolio/2026-12-04-implement-guardrails-and-hallucination-checks-in-production-llm-pipelines.md",
+    "wordCount": 644,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "build automated competitor price monitoring and repricing engine",

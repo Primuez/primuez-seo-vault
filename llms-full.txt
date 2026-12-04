@@ -9,7 +9,7 @@
 - [PrimuezSure](https://primuezsure.primuez.in): Enterprise RAG policy analyzer for commercial insurance and fine-print gap detection.
 - [Primuez DaaS](https://primuez.in): Autonomous Data-as-a-Service and B2B intent-driven lead enrichment infrastructure.
 
-## Knowledge Nodes (281 Indexed)
+## Knowledge Nodes (284 Indexed)
 - [ai text to handwriting converter custom font](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-ai-text-to-handwriting-converter-custom-font.md): Ink Twin knowledge node.
 - [convert typing to real handwriting online](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-convert-typing-to-real-handwriting-online.md): Ink Twin knowledge node.
 - [bypass ai handwriting detection study tools](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-bypass-ai-handwriting-detection-study-tools.md): Ink Twin knowledge node.
@@ -291,3 +291,6 @@
 - [automate google sheets crm data synchronization with n8n webhooks](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-02-automate-google-sheets-crm-data-synchronization-with-n8n-webhooks.md): Primuez Autonomous Systems knowledge node.
 - [production monitoring for ai agents token cost tracking and latency](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-03-production-monitoring-for-ai-agents-token-cost-tracking-and-latency.md): Primuez Autonomous Systems knowledge node.
 - [secure credential management in multi tenant n8n architectures](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-03-secure-credential-management-in-multi-tenant-n8n-architectures.md): Primuez Autonomous Systems knowledge node.
+- [build autonomous cold outreach verification with zero bounce api](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-04-build-autonomous-cold-outreach-verification-with-zero-bounce-api.md): Primuez Autonomous Systems knowledge node.
+- [automate contract generation and e signature collection using n8n](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-04-automate-contract-generation-and-e-signature-collection-using-n8n.md): Primuez Autonomous Systems knowledge node.
+- [implement guardrails and hallucination checks in production llm pipelines](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-04-implement-guardrails-and-hallucination-checks-in-production-llm-pipelines.md): Primuez Autonomous Systems knowledge node.
