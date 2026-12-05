@@ -1,11 +1,11 @@
 {
   "engine": "Primuez Autonomous SEO+GEO+AEO Engine v2.0",
   "status": "ONLINE",
-  "lastSync": "2026-12-04T00:02:33.301Z",
+  "lastSync": "2026-12-05T00:03:02.645Z",
   "totalNodes": 373,
-  "publishedNodes": 284,
-  "pendingNodes": 89,
-  "progressPercentage": 76,
+  "publishedNodes": 287,
+  "pendingNodes": 86,
+  "progressPercentage": 77,
   "geoScore": 98.8,
   "aeoScore": 99.2,
   "schemaCoverage": 100,
@@ -20,7 +20,7 @@
     },
     "primuez.in": {
       "total": 93,
-      "completed": 74
+      "completed": 77
     },
     "linkedin.com/in/rahul-kasturiya-796910363": {
       "total": 44,
@@ -32,6 +32,39 @@
     }
   },
   "recentGenerations": [
+    {
+      "keyword": "deploy autonomous voice ai agents with webhooks and speech models",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-05T00:03:02.638Z",
+      "filePath": "portfolio/2026-12-05-deploy-autonomous-voice-ai-agents-with-webhooks-and-speech-models.md",
+      "wordCount": 661,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "n8n enterprise rbac role based access control and audit logging",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-05T00:02:25.232Z",
+      "filePath": "portfolio/2026-12-05-n8n-enterprise-rbac-role-based-access-control-and-audit-logging.md",
+      "wordCount": 700,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "build automated competitor price monitoring and repricing engine",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-05T00:01:34.889Z",
+      "filePath": "portfolio/2026-12-05-build-automated-competitor-price-monitoring-and-repricing-engine.md",
+      "wordCount": 669,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
     {
       "keyword": "implement guardrails and hallucination checks in production llm pipelines",
       "app": "primuez.in",
@@ -86,60 +119,9 @@
       "wordCount": 851,
       "geoOptimized": true,
       "aeoOptimized": true
-    },
-    {
-      "keyword": "automate google sheets crm data synchronization with n8n webhooks",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-02T00:01:57.379Z",
-      "filePath": "portfolio/2026-12-02-automate-google-sheets-crm-data-synchronization-with-n8n-webhooks.md",
-      "wordCount": 1012,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "build automated youtube content repurposing pipeline with whisper and llms",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-02T00:01:12.691Z",
-      "filePath": "portfolio/2026-12-02-build-automated-youtube-content-repurposing-pipeline-with-whisper-and-llms.md",
-      "wordCount": 678,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "optimize n8n execution performance and prevent memory leaks",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-02T00:00:46.830Z",
-      "filePath": "portfolio/2026-12-02-optimize-n8n-execution-performance-and-prevent-memory-leaks.md",
-      "wordCount": 749,
-      "geoOptimized": true,
-      "aeoOptimized": true
     }
   ],
   "upcomingQueue": [
-    {
-      "keyword": "build automated competitor price monitoring and repricing engine",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "n8n enterprise rbac role based access control and audit logging",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "deploy autonomous voice ai agents with webhooks and speech models",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
     {
       "keyword": "migrate python backend scripts to maintainable visual n8n pipelines",
       "app": "primuez.in",
@@ -166,6 +148,24 @@
     },
     {
       "keyword": "automate supply chain order status updates and vendor notifications",
+      "app": "primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "build autonomous social media listening and sentiment alerting bots",
+      "app": "primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "integrate composio tools with autonomous ai agent frameworks",
+      "app": "primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "automated employee offboarding and saas license revocation workflows",
       "app": "primuez.in",
       "generated": false,
       "addedAt": "2026-10-11T04:43:08.862992+00:00"

@@ -9,7 +9,7 @@
 - [PrimuezSure](https://primuezsure.primuez.in): Enterprise RAG policy analyzer for commercial insurance and fine-print gap detection.
 - [Primuez DaaS](https://primuez.in): Autonomous Data-as-a-Service and B2B intent-driven lead enrichment infrastructure.
 
-## Knowledge Nodes (284 Indexed)
+## Knowledge Nodes (287 Indexed)
 - [ai text to handwriting converter custom font](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-ai-text-to-handwriting-converter-custom-font.md): Ink Twin knowledge node.
 - [convert typing to real handwriting online](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-convert-typing-to-real-handwriting-online.md): Ink Twin knowledge node.
 - [bypass ai handwriting detection study tools](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-bypass-ai-handwriting-detection-study-tools.md): Ink Twin knowledge node.
@@ -294,3 +294,6 @@
 - [build autonomous cold outreach verification with zero bounce api](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-04-build-autonomous-cold-outreach-verification-with-zero-bounce-api.md): Primuez Autonomous Systems knowledge node.
 - [automate contract generation and e signature collection using n8n](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-04-automate-contract-generation-and-e-signature-collection-using-n8n.md): Primuez Autonomous Systems knowledge node.
 - [implement guardrails and hallucination checks in production llm pipelines](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-04-implement-guardrails-and-hallucination-checks-in-production-llm-pipelines.md): Primuez Autonomous Systems knowledge node.
+- [build automated competitor price monitoring and repricing engine](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-05-build-automated-competitor-price-monitoring-and-repricing-engine.md): Primuez Autonomous Systems knowledge node.
+- [n8n enterprise rbac role based access control and audit logging](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-05-n8n-enterprise-rbac-role-based-access-control-and-audit-logging.md): Primuez Autonomous Systems knowledge node.
+- [deploy autonomous voice ai agents with webhooks and speech models](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-05-deploy-autonomous-voice-ai-agents-with-webhooks-and-speech-models.md): Primuez Autonomous Systems knowledge node.

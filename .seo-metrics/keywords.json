@@ -2996,20 +2996,35 @@
   {
     "keyword": "build automated competitor price monitoring and repricing engine",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-05T00:01:34.889Z",
+    "filePath": "portfolio/2026-12-05-build-automated-competitor-price-monitoring-and-repricing-engine.md",
+    "wordCount": 669,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "n8n enterprise rbac role based access control and audit logging",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-05T00:02:25.232Z",
+    "filePath": "portfolio/2026-12-05-n8n-enterprise-rbac-role-based-access-control-and-audit-logging.md",
+    "wordCount": 700,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "deploy autonomous voice ai agents with webhooks and speech models",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-05T00:03:02.638Z",
+    "filePath": "portfolio/2026-12-05-deploy-autonomous-voice-ai-agents-with-webhooks-and-speech-models.md",
+    "wordCount": 661,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "migrate python backend scripts to maintainable visual n8n pipelines",
