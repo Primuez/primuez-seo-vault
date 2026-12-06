@@ -1,11 +1,11 @@
 {
   "engine": "Primuez Autonomous SEO+GEO+AEO Engine v2.0",
   "status": "ONLINE",
-  "lastSync": "2026-12-05T00:03:02.645Z",
+  "lastSync": "2026-12-06T00:02:18.097Z",
   "totalNodes": 373,
-  "publishedNodes": 287,
-  "pendingNodes": 86,
-  "progressPercentage": 77,
+  "publishedNodes": 290,
+  "pendingNodes": 83,
+  "progressPercentage": 78,
   "geoScore": 98.8,
   "aeoScore": 99.2,
   "schemaCoverage": 100,
@@ -20,7 +20,7 @@
     },
     "primuez.in": {
       "total": 93,
-      "completed": 77
+      "completed": 80
     },
     "linkedin.com/in/rahul-kasturiya-796910363": {
       "total": 44,
@@ -32,6 +32,39 @@
     }
   },
   "recentGenerations": [
+    {
+      "keyword": "build self updating dynamic sitemaps and programmatic seo engines",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-06T00:02:18.088Z",
+      "filePath": "portfolio/2026-12-06-build-self-updating-dynamic-sitemaps-and-programmatic-seo-engines.md",
+      "wordCount": 618,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "automated churn prediction and proactive customer re engagement workflows",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-06T00:01:33.921Z",
+      "filePath": "portfolio/2026-12-06-automated-churn-prediction-and-proactive-customer-re-engagement-workflows.md",
+      "wordCount": 644,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "migrate python backend scripts to maintainable visual n8n pipelines",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-06T00:00:50.890Z",
+      "filePath": "portfolio/2026-12-06-migrate-python-backend-scripts-to-maintainable-visual-n8n-pipelines.md",
+      "wordCount": 699,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
     {
       "keyword": "deploy autonomous voice ai agents with webhooks and speech models",
       "app": "primuez.in",
@@ -86,60 +119,9 @@
       "wordCount": 661,
       "geoOptimized": true,
       "aeoOptimized": true
-    },
-    {
-      "keyword": "build autonomous cold outreach verification with zero bounce api",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-04T00:00:45.863Z",
-      "filePath": "portfolio/2026-12-04-build-autonomous-cold-outreach-verification-with-zero-bounce-api.md",
-      "wordCount": 667,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "secure credential management in multi tenant n8n architectures",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-03T00:01:17.276Z",
-      "filePath": "portfolio/2026-12-03-secure-credential-management-in-multi-tenant-n8n-architectures.md",
-      "wordCount": 764,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "production monitoring for ai agents token cost tracking and latency",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-03T00:00:53.500Z",
-      "filePath": "portfolio/2026-12-03-production-monitoring-for-ai-agents-token-cost-tracking-and-latency.md",
-      "wordCount": 851,
-      "geoOptimized": true,
-      "aeoOptimized": true
     }
   ],
   "upcomingQueue": [
-    {
-      "keyword": "migrate python backend scripts to maintainable visual n8n pipelines",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "automated churn prediction and proactive customer re engagement workflows",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "build self updating dynamic sitemaps and programmatic seo engines",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
     {
       "keyword": "architect multi modal rag for technical engineering documentation",
       "app": "primuez.in",
@@ -166,6 +148,24 @@
     },
     {
       "keyword": "automated employee offboarding and saas license revocation workflows",
+      "app": "primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "implement exponential backoff and retry queues in n8n pipelines",
+      "app": "primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "build high throughput email parser and structured data extractor",
+      "app": "primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "automate monthly financial reporting and p&l dashboard generation",
       "app": "primuez.in",
       "generated": false,
       "addedAt": "2026-10-11T04:43:08.862992+00:00"

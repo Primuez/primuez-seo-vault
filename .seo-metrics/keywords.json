@@ -3029,20 +3029,35 @@
   {
     "keyword": "migrate python backend scripts to maintainable visual n8n pipelines",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-06T00:00:50.890Z",
+    "filePath": "portfolio/2026-12-06-migrate-python-backend-scripts-to-maintainable-visual-n8n-pipelines.md",
+    "wordCount": 699,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "automated churn prediction and proactive customer re engagement workflows",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-06T00:01:33.921Z",
+    "filePath": "portfolio/2026-12-06-automated-churn-prediction-and-proactive-customer-re-engagement-workflows.md",
+    "wordCount": 644,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "build self updating dynamic sitemaps and programmatic seo engines",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-06T00:02:18.088Z",
+    "filePath": "portfolio/2026-12-06-build-self-updating-dynamic-sitemaps-and-programmatic-seo-engines.md",
+    "wordCount": 618,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "architect multi modal rag for technical engineering documentation",
