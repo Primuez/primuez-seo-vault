@@ -3062,20 +3062,35 @@
   {
     "keyword": "architect multi modal rag for technical engineering documentation",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-07T00:00:47.986Z",
+    "filePath": "portfolio/2026-12-07-architect-multi-modal-rag-for-technical-engineering-documentation.md",
+    "wordCount": 798,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "automate supply chain order status updates and vendor notifications",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-07T00:01:12.319Z",
+    "filePath": "portfolio/2026-12-07-automate-supply-chain-order-status-updates-and-vendor-notifications.md",
+    "wordCount": 829,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "build autonomous social media listening and sentiment alerting bots",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-07T00:01:26.386Z",
+    "filePath": "portfolio/2026-12-07-build-autonomous-social-media-listening-and-sentiment-alerting-bots.md",
+    "wordCount": 758,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "integrate composio tools with autonomous ai agent frameworks",

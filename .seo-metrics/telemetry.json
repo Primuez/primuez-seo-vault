@@ -1,11 +1,11 @@
 {
   "engine": "Primuez Autonomous SEO+GEO+AEO Engine v2.0",
   "status": "ONLINE",
-  "lastSync": "2026-12-06T00:02:18.097Z",
+  "lastSync": "2026-12-07T00:01:26.389Z",
   "totalNodes": 373,
-  "publishedNodes": 290,
-  "pendingNodes": 83,
-  "progressPercentage": 78,
+  "publishedNodes": 293,
+  "pendingNodes": 80,
+  "progressPercentage": 79,
   "geoScore": 98.8,
   "aeoScore": 99.2,
   "schemaCoverage": 100,
@@ -20,7 +20,7 @@
     },
     "primuez.in": {
       "total": 93,
-      "completed": 80
+      "completed": 83
     },
     "linkedin.com/in/rahul-kasturiya-796910363": {
       "total": 44,
@@ -32,6 +32,39 @@
     }
   },
   "recentGenerations": [
+    {
+      "keyword": "build autonomous social media listening and sentiment alerting bots",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-07T00:01:26.386Z",
+      "filePath": "portfolio/2026-12-07-build-autonomous-social-media-listening-and-sentiment-alerting-bots.md",
+      "wordCount": 758,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "automate supply chain order status updates and vendor notifications",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-07T00:01:12.319Z",
+      "filePath": "portfolio/2026-12-07-automate-supply-chain-order-status-updates-and-vendor-notifications.md",
+      "wordCount": 829,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "architect multi modal rag for technical engineering documentation",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-07T00:00:47.986Z",
+      "filePath": "portfolio/2026-12-07-architect-multi-modal-rag-for-technical-engineering-documentation.md",
+      "wordCount": 798,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
     {
       "keyword": "build self updating dynamic sitemaps and programmatic seo engines",
       "app": "primuez.in",
@@ -86,60 +119,9 @@
       "wordCount": 700,
       "geoOptimized": true,
       "aeoOptimized": true
-    },
-    {
-      "keyword": "build automated competitor price monitoring and repricing engine",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-05T00:01:34.889Z",
-      "filePath": "portfolio/2026-12-05-build-automated-competitor-price-monitoring-and-repricing-engine.md",
-      "wordCount": 669,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "implement guardrails and hallucination checks in production llm pipelines",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-04T00:02:33.297Z",
-      "filePath": "portfolio/2026-12-04-implement-guardrails-and-hallucination-checks-in-production-llm-pipelines.md",
-      "wordCount": 644,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "automate contract generation and e signature collection using n8n",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-04T00:01:42.079Z",
-      "filePath": "portfolio/2026-12-04-automate-contract-generation-and-e-signature-collection-using-n8n.md",
-      "wordCount": 661,
-      "geoOptimized": true,
-      "aeoOptimized": true
     }
   ],
   "upcomingQueue": [
-    {
-      "keyword": "architect multi modal rag for technical engineering documentation",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "automate supply chain order status updates and vendor notifications",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "build autonomous social media listening and sentiment alerting bots",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
     {
       "keyword": "integrate composio tools with autonomous ai agent frameworks",
       "app": "primuez.in",
@@ -166,6 +148,24 @@
     },
     {
       "keyword": "automate monthly financial reporting and p&l dashboard generation",
+      "app": "primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "design resilient microservices with event driven n8n architecture",
+      "app": "primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "build custom webhook listeners with secret signature verification",
+      "app": "primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "automate candidate resume screening and interview scheduling with llms",
       "app": "primuez.in",
       "generated": false,
       "addedAt": "2026-10-11T04:43:08.862992+00:00"

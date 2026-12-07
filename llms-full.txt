@@ -9,7 +9,7 @@
 - [PrimuezSure](https://primuezsure.primuez.in): Enterprise RAG policy analyzer for commercial insurance and fine-print gap detection.
 - [Primuez DaaS](https://primuez.in): Autonomous Data-as-a-Service and B2B intent-driven lead enrichment infrastructure.
 
-## Knowledge Nodes (290 Indexed)
+## Knowledge Nodes (293 Indexed)
 - [ai text to handwriting converter custom font](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-ai-text-to-handwriting-converter-custom-font.md): Ink Twin knowledge node.
 - [convert typing to real handwriting online](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-convert-typing-to-real-handwriting-online.md): Ink Twin knowledge node.
 - [bypass ai handwriting detection study tools](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-bypass-ai-handwriting-detection-study-tools.md): Ink Twin knowledge node.
@@ -300,3 +300,6 @@
 - [migrate python backend scripts to maintainable visual n8n pipelines](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-06-migrate-python-backend-scripts-to-maintainable-visual-n8n-pipelines.md): Primuez Autonomous Systems knowledge node.
 - [automated churn prediction and proactive customer re engagement workflows](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-06-automated-churn-prediction-and-proactive-customer-re-engagement-workflows.md): Primuez Autonomous Systems knowledge node.
 - [build self updating dynamic sitemaps and programmatic seo engines](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-06-build-self-updating-dynamic-sitemaps-and-programmatic-seo-engines.md): Primuez Autonomous Systems knowledge node.
+- [architect multi modal rag for technical engineering documentation](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-07-architect-multi-modal-rag-for-technical-engineering-documentation.md): Primuez Autonomous Systems knowledge node.
+- [automate supply chain order status updates and vendor notifications](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-07-automate-supply-chain-order-status-updates-and-vendor-notifications.md): Primuez Autonomous Systems knowledge node.
+- [build autonomous social media listening and sentiment alerting bots](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-07-build-autonomous-social-media-listening-and-sentiment-alerting-bots.md): Primuez Autonomous Systems knowledge node.
