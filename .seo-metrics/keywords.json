@@ -3128,20 +3128,35 @@
   {
     "keyword": "build high throughput email parser and structured data extractor",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-09T00:00:50.150Z",
+    "filePath": "portfolio/2026-12-09-build-high-throughput-email-parser-and-structured-data-extractor.md",
+    "wordCount": 815,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "automate monthly financial reporting and p&l dashboard generation",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-09T00:02:03.134Z",
+    "filePath": "portfolio/2026-12-09-automate-monthly-financial-reporting-and-pl-dashboard-generation.md",
+    "wordCount": 790,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "design resilient microservices with event driven n8n architecture",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-09T00:02:32.778Z",
+    "filePath": "portfolio/2026-12-09-design-resilient-microservices-with-event-driven-n8n-architecture.md",
+    "wordCount": 790,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "build custom webhook listeners with secret signature verification",

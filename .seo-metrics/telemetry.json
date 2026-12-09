@@ -1,11 +1,11 @@
 {
   "engine": "Primuez Autonomous SEO+GEO+AEO Engine v2.0",
   "status": "ONLINE",
-  "lastSync": "2026-12-08T00:01:23.272Z",
+  "lastSync": "2026-12-09T00:02:32.782Z",
   "totalNodes": 373,
-  "publishedNodes": 296,
-  "pendingNodes": 77,
-  "progressPercentage": 79,
+  "publishedNodes": 299,
+  "pendingNodes": 74,
+  "progressPercentage": 80,
   "geoScore": 98.8,
   "aeoScore": 99.2,
   "schemaCoverage": 100,
@@ -20,7 +20,7 @@
     },
     "primuez.in": {
       "total": 93,
-      "completed": 86
+      "completed": 89
     },
     "linkedin.com/in/rahul-kasturiya-796910363": {
       "total": 44,
@@ -32,6 +32,39 @@
     }
   },
   "recentGenerations": [
+    {
+      "keyword": "design resilient microservices with event driven n8n architecture",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-09T00:02:32.778Z",
+      "filePath": "portfolio/2026-12-09-design-resilient-microservices-with-event-driven-n8n-architecture.md",
+      "wordCount": 790,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "automate monthly financial reporting and p&l dashboard generation",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-09T00:02:03.134Z",
+      "filePath": "portfolio/2026-12-09-automate-monthly-financial-reporting-and-pl-dashboard-generation.md",
+      "wordCount": 790,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "build high throughput email parser and structured data extractor",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-09T00:00:50.150Z",
+      "filePath": "portfolio/2026-12-09-build-high-throughput-email-parser-and-structured-data-extractor.md",
+      "wordCount": 815,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
     {
       "keyword": "implement exponential backoff and retry queues in n8n pipelines",
       "app": "primuez.in",
@@ -86,60 +119,9 @@
       "wordCount": 829,
       "geoOptimized": true,
       "aeoOptimized": true
-    },
-    {
-      "keyword": "architect multi modal rag for technical engineering documentation",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-07T00:00:47.986Z",
-      "filePath": "portfolio/2026-12-07-architect-multi-modal-rag-for-technical-engineering-documentation.md",
-      "wordCount": 798,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "build self updating dynamic sitemaps and programmatic seo engines",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-06T00:02:18.088Z",
-      "filePath": "portfolio/2026-12-06-build-self-updating-dynamic-sitemaps-and-programmatic-seo-engines.md",
-      "wordCount": 618,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "automated churn prediction and proactive customer re engagement workflows",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-06T00:01:33.921Z",
-      "filePath": "portfolio/2026-12-06-automated-churn-prediction-and-proactive-customer-re-engagement-workflows.md",
-      "wordCount": 644,
-      "geoOptimized": true,
-      "aeoOptimized": true
     }
   ],
   "upcomingQueue": [
-    {
-      "keyword": "build high throughput email parser and structured data extractor",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "automate monthly financial reporting and p&l dashboard generation",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "design resilient microservices with event driven n8n architecture",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
     {
       "keyword": "build custom webhook listeners with secret signature verification",
       "app": "primuez.in",
@@ -166,6 +148,24 @@
     },
     {
       "keyword": "autonomous b2b data as a service pipeline architecture",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "scrape google maps local business leads with verified emails and phones",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "intent based b2b company discovery and executive contact enrichment",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "automated apify actors to hubspot and salesforce crm synchronization",
       "app": "daas.primuez.in",
       "generated": false,
       "addedAt": "2026-10-11T04:43:08.862992+00:00"

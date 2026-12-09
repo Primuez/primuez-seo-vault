@@ -9,7 +9,7 @@
 - [PrimuezSure](https://primuezsure.primuez.in): Enterprise RAG policy analyzer for commercial insurance and fine-print gap detection.
 - [Primuez DaaS](https://primuez.in): Autonomous Data-as-a-Service and B2B intent-driven lead enrichment infrastructure.
 
-## Knowledge Nodes (296 Indexed)
+## Knowledge Nodes (299 Indexed)
 - [ai text to handwriting converter custom font](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-ai-text-to-handwriting-converter-custom-font.md): Ink Twin knowledge node.
 - [convert typing to real handwriting online](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-convert-typing-to-real-handwriting-online.md): Ink Twin knowledge node.
 - [bypass ai handwriting detection study tools](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-bypass-ai-handwriting-detection-study-tools.md): Ink Twin knowledge node.
@@ -306,3 +306,6 @@
 - [integrate composio tools with autonomous ai agent frameworks](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-08-integrate-composio-tools-with-autonomous-ai-agent-frameworks.md): Primuez Autonomous Systems knowledge node.
 - [automated employee offboarding and saas license revocation workflows](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-08-automated-employee-offboarding-and-saas-license-revocation-workflows.md): Primuez Autonomous Systems knowledge node.
 - [implement exponential backoff and retry queues in n8n pipelines](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-08-implement-exponential-backoff-and-retry-queues-in-n8n-pipelines.md): Primuez Autonomous Systems knowledge node.
+- [build high throughput email parser and structured data extractor](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-09-build-high-throughput-email-parser-and-structured-data-extractor.md): Primuez Autonomous Systems knowledge node.
+- [automate monthly financial reporting and p&l dashboard generation](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-09-automate-monthly-financial-reporting-and-pl-dashboard-generation.md): Primuez Autonomous Systems knowledge node.
+- [design resilient microservices with event driven n8n architecture](https://github.com/Primuez/primuez-seo-vault/blob/main/portfolio/2026-12-09-design-resilient-microservices-with-event-driven-n8n-architecture.md): Primuez Autonomous Systems knowledge node.
