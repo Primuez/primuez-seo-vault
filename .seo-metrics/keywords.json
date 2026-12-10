@@ -3161,20 +3161,35 @@
   {
     "keyword": "build custom webhook listeners with secret signature verification",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-10T00:01:16.704Z",
+    "filePath": "portfolio/2026-12-10-build-custom-webhook-listeners-with-secret-signature-verification.md",
+    "wordCount": 840,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "automate candidate resume screening and interview scheduling with llms",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-10T00:01:36.371Z",
+    "filePath": "portfolio/2026-12-10-automate-candidate-resume-screening-and-interview-scheduling-with-llms.md",
+    "wordCount": 790,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "production ready local llm deployment with vllm and n8n integration",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-10T00:02:37.307Z",
+    "filePath": "portfolio/2026-12-10-production-ready-local-llm-deployment-with-vllm-and-n8n-integration.md",
+    "wordCount": 783,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "architect scalable data scraping pipelines with proxy rotation",

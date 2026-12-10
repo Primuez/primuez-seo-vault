@@ -1,11 +1,11 @@
 {
   "engine": "Primuez Autonomous SEO+GEO+AEO Engine v2.0",
   "status": "ONLINE",
-  "lastSync": "2026-12-09T00:02:32.782Z",
+  "lastSync": "2026-12-10T00:02:37.315Z",
   "totalNodes": 373,
-  "publishedNodes": 299,
-  "pendingNodes": 74,
-  "progressPercentage": 80,
+  "publishedNodes": 302,
+  "pendingNodes": 71,
+  "progressPercentage": 81,
   "geoScore": 98.8,
   "aeoScore": 99.2,
   "schemaCoverage": 100,
@@ -20,7 +20,7 @@
     },
     "primuez.in": {
       "total": 93,
-      "completed": 89
+      "completed": 92
     },
     "linkedin.com/in/rahul-kasturiya-796910363": {
       "total": 44,
@@ -32,6 +32,39 @@
     }
   },
   "recentGenerations": [
+    {
+      "keyword": "production ready local llm deployment with vllm and n8n integration",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-10T00:02:37.307Z",
+      "filePath": "portfolio/2026-12-10-production-ready-local-llm-deployment-with-vllm-and-n8n-integration.md",
+      "wordCount": 783,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "automate candidate resume screening and interview scheduling with llms",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-10T00:01:36.371Z",
+      "filePath": "portfolio/2026-12-10-automate-candidate-resume-screening-and-interview-scheduling-with-llms.md",
+      "wordCount": 790,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "build custom webhook listeners with secret signature verification",
+      "app": "primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-10T00:01:16.704Z",
+      "filePath": "portfolio/2026-12-10-build-custom-webhook-listeners-with-secret-signature-verification.md",
+      "wordCount": 840,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
     {
       "keyword": "design resilient microservices with event driven n8n architecture",
       "app": "primuez.in",
@@ -86,60 +119,9 @@
       "wordCount": 835,
       "geoOptimized": true,
       "aeoOptimized": true
-    },
-    {
-      "keyword": "integrate composio tools with autonomous ai agent frameworks",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-08T00:00:39.648Z",
-      "filePath": "portfolio/2026-12-08-integrate-composio-tools-with-autonomous-ai-agent-frameworks.md",
-      "wordCount": 923,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "build autonomous social media listening and sentiment alerting bots",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-07T00:01:26.386Z",
-      "filePath": "portfolio/2026-12-07-build-autonomous-social-media-listening-and-sentiment-alerting-bots.md",
-      "wordCount": 758,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "automate supply chain order status updates and vendor notifications",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-07T00:01:12.319Z",
-      "filePath": "portfolio/2026-12-07-automate-supply-chain-order-status-updates-and-vendor-notifications.md",
-      "wordCount": 829,
-      "geoOptimized": true,
-      "aeoOptimized": true
     }
   ],
   "upcomingQueue": [
-    {
-      "keyword": "build custom webhook listeners with secret signature verification",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "automate candidate resume screening and interview scheduling with llms",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "production ready local llm deployment with vllm and n8n integration",
-      "app": "primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
     {
       "keyword": "architect scalable data scraping pipelines with proxy rotation",
       "app": "primuez.in",
@@ -166,6 +148,24 @@
     },
     {
       "keyword": "automated apify actors to hubspot and salesforce crm synchronization",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "extract verified decision maker linkedin profiles using clay and apify",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "real time competitor hiring signal monitoring and lead generation",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "automated tech stack detection on prospective client websites",
       "app": "daas.primuez.in",
       "generated": false,
       "addedAt": "2026-10-11T04:43:08.862992+00:00"
