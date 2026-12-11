@@ -3194,20 +3194,35 @@
   {
     "keyword": "architect scalable data scraping pipelines with proxy rotation",
     "app": "primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-11T00:02:07.034Z",
+    "filePath": "portfolio/2026-12-11-architect-scalable-data-scraping-pipelines-with-proxy-rotation.md",
+    "wordCount": 805,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "autonomous b2b data as a service pipeline architecture",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-11T00:03:07.313Z",
+    "filePath": "daas/2026-12-11-autonomous-b2b-data-as-a-service-pipeline-architecture.md",
+    "wordCount": 780,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "scrape google maps local business leads with verified emails and phones",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-11T00:04:05.287Z",
+    "filePath": "daas/2026-12-11-scrape-google-maps-local-business-leads-with-verified-emails-and-phones.md",
+    "wordCount": 799,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "intent based b2b company discovery and executive contact enrichment",
