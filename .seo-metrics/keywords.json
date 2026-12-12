@@ -3227,20 +3227,35 @@
   {
     "keyword": "intent based b2b company discovery and executive contact enrichment",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-12T00:01:18.100Z",
+    "filePath": "daas/2026-12-12-intent-based-b2b-company-discovery-and-executive-contact-enrichment.md",
+    "wordCount": 738,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "automated apify actors to hubspot and salesforce crm synchronization",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-12T00:02:17.056Z",
+    "filePath": "daas/2026-12-12-automated-apify-actors-to-hubspot-and-salesforce-crm-synchronization.md",
+    "wordCount": 826,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "extract verified decision maker linkedin profiles using clay and apify",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-12T00:02:31.513Z",
+    "filePath": "daas/2026-12-12-extract-verified-decision-maker-linkedin-profiles-using-clay-and-apify.md",
+    "wordCount": 765,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "real time competitor hiring signal monitoring and lead generation",
