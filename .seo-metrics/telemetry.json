@@ -1,10 +1,10 @@
 {
   "engine": "Primuez Autonomous SEO+GEO+AEO Engine v2.0",
   "status": "ONLINE",
-  "lastSync": "2026-12-12T00:02:31.518Z",
+  "lastSync": "2026-12-13T00:02:13.583Z",
   "totalNodes": 373,
-  "publishedNodes": 308,
-  "pendingNodes": 65,
+  "publishedNodes": 311,
+  "pendingNodes": 62,
   "progressPercentage": 83,
   "geoScore": 98.8,
   "aeoScore": 99.2,
@@ -28,10 +28,43 @@
     },
     "daas.primuez.in": {
       "total": 54,
-      "completed": 19
+      "completed": 22
     }
   },
   "recentGenerations": [
+    {
+      "keyword": "build custom b2b lead scraping engine with rotating residential proxies",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-13T00:02:13.566Z",
+      "filePath": "daas/2026-12-13-build-custom-b2b-lead-scraping-engine-with-rotating-residential-proxies.md",
+      "wordCount": 803,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "automated tech stack detection on prospective client websites",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-13T00:01:34.674Z",
+      "filePath": "daas/2026-12-13-automated-tech-stack-detection-on-prospective-client-websites.md",
+      "wordCount": 647,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "real time competitor hiring signal monitoring and lead generation",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-13T00:01:19.438Z",
+      "filePath": "daas/2026-12-13-real-time-competitor-hiring-signal-monitoring-and-lead-generation.md",
+      "wordCount": 731,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
     {
       "keyword": "extract verified decision maker linkedin profiles using clay and apify",
       "app": "daas.primuez.in",
@@ -86,60 +119,9 @@
       "wordCount": 780,
       "geoOptimized": true,
       "aeoOptimized": true
-    },
-    {
-      "keyword": "architect scalable data scraping pipelines with proxy rotation",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-11T00:02:07.034Z",
-      "filePath": "portfolio/2026-12-11-architect-scalable-data-scraping-pipelines-with-proxy-rotation.md",
-      "wordCount": 805,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "production ready local llm deployment with vllm and n8n integration",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-10T00:02:37.307Z",
-      "filePath": "portfolio/2026-12-10-production-ready-local-llm-deployment-with-vllm-and-n8n-integration.md",
-      "wordCount": 783,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "automate candidate resume screening and interview scheduling with llms",
-      "app": "primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-10T00:01:36.371Z",
-      "filePath": "portfolio/2026-12-10-automate-candidate-resume-screening-and-interview-scheduling-with-llms.md",
-      "wordCount": 790,
-      "geoOptimized": true,
-      "aeoOptimized": true
     }
   ],
   "upcomingQueue": [
-    {
-      "keyword": "real time competitor hiring signal monitoring and lead generation",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "automated tech stack detection on prospective client websites",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "build custom b2b lead scraping engine with rotating residential proxies",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
     {
       "keyword": "scrape and enrich ecommerce stores using shopify and woocommerce",
       "app": "daas.primuez.in",
@@ -166,6 +148,24 @@
     },
     {
       "keyword": "scrape verified email addresses with zero bounce rate verification",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "build automated job board scraper to detect active agency hiring needs",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "extract b2b leads from clutch upwork and fiverr agency directories",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "real time business registration and corporate registry data scraping",
       "app": "daas.primuez.in",
       "generated": false,
       "addedAt": "2026-10-11T04:43:08.862992+00:00"
