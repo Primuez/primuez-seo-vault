@@ -1,11 +1,11 @@
 {
   "engine": "Primuez Autonomous SEO+GEO+AEO Engine v2.0",
   "status": "ONLINE",
-  "lastSync": "2026-12-13T00:02:13.583Z",
+  "lastSync": "2026-12-14T00:04:19.932Z",
   "totalNodes": 373,
-  "publishedNodes": 311,
-  "pendingNodes": 62,
-  "progressPercentage": 83,
+  "publishedNodes": 314,
+  "pendingNodes": 59,
+  "progressPercentage": 84,
   "geoScore": 98.8,
   "aeoScore": 99.2,
   "schemaCoverage": 100,
@@ -28,10 +28,43 @@
     },
     "daas.primuez.in": {
       "total": 54,
-      "completed": 22
+      "completed": 25
     }
   },
   "recentGenerations": [
+    {
+      "keyword": "enrich raw domain names with verified founders and c level executives",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-14T00:04:19.919Z",
+      "filePath": "daas/2026-12-14-enrich-raw-domain-names-with-verified-founders-and-c-level-executives.md",
+      "wordCount": 887,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "automated local service business directory lead extraction pipeline",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-14T00:03:14.041Z",
+      "filePath": "daas/2026-12-14-automated-local-service-business-directory-lead-extraction-pipeline.md",
+      "wordCount": 877,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "scrape and enrich ecommerce stores using shopify and woocommerce",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-14T00:02:10.540Z",
+      "filePath": "daas/2026-12-14-scrape-and-enrich-ecommerce-stores-using-shopify-and-woocommerce.md",
+      "wordCount": 823,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
     {
       "keyword": "build custom b2b lead scraping engine with rotating residential proxies",
       "app": "daas.primuez.in",
@@ -86,60 +119,9 @@
       "wordCount": 826,
       "geoOptimized": true,
       "aeoOptimized": true
-    },
-    {
-      "keyword": "intent based b2b company discovery and executive contact enrichment",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-12T00:01:18.100Z",
-      "filePath": "daas/2026-12-12-intent-based-b2b-company-discovery-and-executive-contact-enrichment.md",
-      "wordCount": 738,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "scrape google maps local business leads with verified emails and phones",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-11T00:04:05.287Z",
-      "filePath": "daas/2026-12-11-scrape-google-maps-local-business-leads-with-verified-emails-and-phones.md",
-      "wordCount": 799,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "autonomous b2b data as a service pipeline architecture",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-11T00:03:07.313Z",
-      "filePath": "daas/2026-12-11-autonomous-b2b-data-as-a-service-pipeline-architecture.md",
-      "wordCount": 780,
-      "geoOptimized": true,
-      "aeoOptimized": true
     }
   ],
   "upcomingQueue": [
-    {
-      "keyword": "scrape and enrich ecommerce stores using shopify and woocommerce",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "automated local service business directory lead extraction pipeline",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "enrich raw domain names with verified founders and c level executives",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
     {
       "keyword": "automated crunchbase and pitchbook startup funding data monitoring",
       "app": "daas.primuez.in",
@@ -166,6 +148,24 @@
     },
     {
       "keyword": "real time business registration and corporate registry data scraping",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "automate prospect social media activity tracking for warm outbound timing",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "scrape b2b reviews from g2 and trustpilot to find dissatisfied competitor users",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "enrich google search console ranking drop alerts into client pitches",
       "app": "daas.primuez.in",
       "generated": false,
       "addedAt": "2026-10-11T04:43:08.862992+00:00"
