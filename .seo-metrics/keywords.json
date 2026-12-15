@@ -3326,20 +3326,35 @@
   {
     "keyword": "automated crunchbase and pitchbook startup funding data monitoring",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-15T00:01:16.589Z",
+    "filePath": "daas/2026-12-15-automated-crunchbase-and-pitchbook-startup-funding-data-monitoring.md",
+    "wordCount": 1060,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "scrape verified email addresses with zero bounce rate verification",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-15T00:01:40.422Z",
+    "filePath": "daas/2026-12-15-scrape-verified-email-addresses-with-zero-bounce-rate-verification.md",
+    "wordCount": 923,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "build automated job board scraper to detect active agency hiring needs",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-15T00:01:55.238Z",
+    "filePath": "daas/2026-12-15-build-automated-job-board-scraper-to-detect-active-agency-hiring-needs.md",
+    "wordCount": 856,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "extract b2b leads from clutch upwork and fiverr agency directories",

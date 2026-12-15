@@ -1,11 +1,11 @@
 {
   "engine": "Primuez Autonomous SEO+GEO+AEO Engine v2.0",
   "status": "ONLINE",
-  "lastSync": "2026-12-14T00:04:19.932Z",
+  "lastSync": "2026-12-15T00:01:55.274Z",
   "totalNodes": 373,
-  "publishedNodes": 314,
-  "pendingNodes": 59,
-  "progressPercentage": 84,
+  "publishedNodes": 317,
+  "pendingNodes": 56,
+  "progressPercentage": 85,
   "geoScore": 98.8,
   "aeoScore": 99.2,
   "schemaCoverage": 100,
@@ -28,10 +28,43 @@
     },
     "daas.primuez.in": {
       "total": 54,
-      "completed": 25
+      "completed": 28
     }
   },
   "recentGenerations": [
+    {
+      "keyword": "build automated job board scraper to detect active agency hiring needs",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-15T00:01:55.238Z",
+      "filePath": "daas/2026-12-15-build-automated-job-board-scraper-to-detect-active-agency-hiring-needs.md",
+      "wordCount": 856,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "scrape verified email addresses with zero bounce rate verification",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-15T00:01:40.422Z",
+      "filePath": "daas/2026-12-15-scrape-verified-email-addresses-with-zero-bounce-rate-verification.md",
+      "wordCount": 923,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "automated crunchbase and pitchbook startup funding data monitoring",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-15T00:01:16.589Z",
+      "filePath": "daas/2026-12-15-automated-crunchbase-and-pitchbook-startup-funding-data-monitoring.md",
+      "wordCount": 1060,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
     {
       "keyword": "enrich raw domain names with verified founders and c level executives",
       "app": "daas.primuez.in",
@@ -86,60 +119,9 @@
       "wordCount": 647,
       "geoOptimized": true,
       "aeoOptimized": true
-    },
-    {
-      "keyword": "real time competitor hiring signal monitoring and lead generation",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-13T00:01:19.438Z",
-      "filePath": "daas/2026-12-13-real-time-competitor-hiring-signal-monitoring-and-lead-generation.md",
-      "wordCount": 731,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "extract verified decision maker linkedin profiles using clay and apify",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-12T00:02:31.513Z",
-      "filePath": "daas/2026-12-12-extract-verified-decision-maker-linkedin-profiles-using-clay-and-apify.md",
-      "wordCount": 765,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "automated apify actors to hubspot and salesforce crm synchronization",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-12T00:02:17.056Z",
-      "filePath": "daas/2026-12-12-automated-apify-actors-to-hubspot-and-salesforce-crm-synchronization.md",
-      "wordCount": 826,
-      "geoOptimized": true,
-      "aeoOptimized": true
     }
   ],
   "upcomingQueue": [
-    {
-      "keyword": "automated crunchbase and pitchbook startup funding data monitoring",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "scrape verified email addresses with zero bounce rate verification",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "build automated job board scraper to detect active agency hiring needs",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
     {
       "keyword": "extract b2b leads from clutch upwork and fiverr agency directories",
       "app": "daas.primuez.in",
@@ -166,6 +148,24 @@
     },
     {
       "keyword": "enrich google search console ranking drop alerts into client pitches",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "automated real estate property listings scraper and investor data pipeline",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "build custom web crawling infrastructure without blocking and cloudflare bans",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "extract wholesale supplier catalogs and pricing tables automatically",
       "app": "daas.primuez.in",
       "generated": false,
       "addedAt": "2026-10-11T04:43:08.862992+00:00"
