@@ -1,11 +1,11 @@
 {
   "engine": "Primuez Autonomous SEO+GEO+AEO Engine v2.0",
   "status": "ONLINE",
-  "lastSync": "2026-12-15T00:01:55.274Z",
+  "lastSync": "2026-12-16T00:01:53.088Z",
   "totalNodes": 373,
-  "publishedNodes": 317,
-  "pendingNodes": 56,
-  "progressPercentage": 85,
+  "publishedNodes": 320,
+  "pendingNodes": 53,
+  "progressPercentage": 86,
   "geoScore": 98.8,
   "aeoScore": 99.2,
   "schemaCoverage": 100,
@@ -28,10 +28,43 @@
     },
     "daas.primuez.in": {
       "total": 54,
-      "completed": 28
+      "completed": 31
     }
   },
   "recentGenerations": [
+    {
+      "keyword": "automate prospect social media activity tracking for warm outbound timing",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-16T00:01:53.079Z",
+      "filePath": "daas/2026-12-16-automate-prospect-social-media-activity-tracking-for-warm-outbound-timing.md",
+      "wordCount": 1009,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "real time business registration and corporate registry data scraping",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-16T00:01:34.455Z",
+      "filePath": "daas/2026-12-16-real-time-business-registration-and-corporate-registry-data-scraping.md",
+      "wordCount": 1012,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "extract b2b leads from clutch upwork and fiverr agency directories",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-16T00:01:22.193Z",
+      "filePath": "daas/2026-12-16-extract-b2b-leads-from-clutch-upwork-and-fiverr-agency-directories.md",
+      "wordCount": 986,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
     {
       "keyword": "build automated job board scraper to detect active agency hiring needs",
       "app": "daas.primuez.in",
@@ -86,60 +119,9 @@
       "wordCount": 877,
       "geoOptimized": true,
       "aeoOptimized": true
-    },
-    {
-      "keyword": "scrape and enrich ecommerce stores using shopify and woocommerce",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-14T00:02:10.540Z",
-      "filePath": "daas/2026-12-14-scrape-and-enrich-ecommerce-stores-using-shopify-and-woocommerce.md",
-      "wordCount": 823,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "build custom b2b lead scraping engine with rotating residential proxies",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-13T00:02:13.566Z",
-      "filePath": "daas/2026-12-13-build-custom-b2b-lead-scraping-engine-with-rotating-residential-proxies.md",
-      "wordCount": 803,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "automated tech stack detection on prospective client websites",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-13T00:01:34.674Z",
-      "filePath": "daas/2026-12-13-automated-tech-stack-detection-on-prospective-client-websites.md",
-      "wordCount": 647,
-      "geoOptimized": true,
-      "aeoOptimized": true
     }
   ],
   "upcomingQueue": [
-    {
-      "keyword": "extract b2b leads from clutch upwork and fiverr agency directories",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "real time business registration and corporate registry data scraping",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "automate prospect social media activity tracking for warm outbound timing",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
     {
       "keyword": "scrape b2b reviews from g2 and trustpilot to find dissatisfied competitor users",
       "app": "daas.primuez.in",
@@ -166,6 +148,24 @@
     },
     {
       "keyword": "extract wholesale supplier catalogs and pricing tables automatically",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "automated b2b lead deduplication and company domain normalization",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "scrape restaurant and hospitality business contacts across metro areas",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "extract b2b email leads from conferences and attendee exhibitor lists",
       "app": "daas.primuez.in",
       "generated": false,
       "addedAt": "2026-10-11T04:43:08.862992+00:00"

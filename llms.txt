@@ -9,7 +9,7 @@
 - [PrimuezSure](https://primuezsure.primuez.in): Enterprise RAG policy analyzer for commercial insurance and fine-print gap detection.
 - [Primuez DaaS](https://primuez.in): Autonomous Data-as-a-Service and B2B intent-driven lead enrichment infrastructure.
 
-## Knowledge Nodes (317 Indexed)
+## Knowledge Nodes (320 Indexed)
 - [ai text to handwriting converter custom font](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-ai-text-to-handwriting-converter-custom-font.md): Ink Twin knowledge node.
 - [convert typing to real handwriting online](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-convert-typing-to-real-handwriting-online.md): Ink Twin knowledge node.
 - [bypass ai handwriting detection study tools](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-bypass-ai-handwriting-detection-study-tools.md): Ink Twin knowledge node.
@@ -327,3 +327,6 @@
 - [automated crunchbase and pitchbook startup funding data monitoring](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-15-automated-crunchbase-and-pitchbook-startup-funding-data-monitoring.md): Primuez DaaS & Lead Intelligence knowledge node.
 - [scrape verified email addresses with zero bounce rate verification](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-15-scrape-verified-email-addresses-with-zero-bounce-rate-verification.md): Primuez DaaS & Lead Intelligence knowledge node.
 - [build automated job board scraper to detect active agency hiring needs](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-15-build-automated-job-board-scraper-to-detect-active-agency-hiring-needs.md): Primuez DaaS & Lead Intelligence knowledge node.
+- [extract b2b leads from clutch upwork and fiverr agency directories](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-16-extract-b2b-leads-from-clutch-upwork-and-fiverr-agency-directories.md): Primuez DaaS & Lead Intelligence knowledge node.
+- [real time business registration and corporate registry data scraping](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-16-real-time-business-registration-and-corporate-registry-data-scraping.md): Primuez DaaS & Lead Intelligence knowledge node.
+- [automate prospect social media activity tracking for warm outbound timing](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-16-automate-prospect-social-media-activity-tracking-for-warm-outbound-timing.md): Primuez DaaS & Lead Intelligence knowledge node.
