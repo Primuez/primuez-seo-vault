@@ -3392,20 +3392,35 @@
   {
     "keyword": "scrape b2b reviews from g2 and trustpilot to find dissatisfied competitor users",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-17T00:01:15.425Z",
+    "filePath": "daas/2026-12-17-scrape-b2b-reviews-from-g2-and-trustpilot-to-find-dissatisfied-competitor-users.md",
+    "wordCount": 994,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "enrich google search console ranking drop alerts into client pitches",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-17T00:01:29.405Z",
+    "filePath": "daas/2026-12-17-enrich-google-search-console-ranking-drop-alerts-into-client-pitches.md",
+    "wordCount": 775,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "automated real estate property listings scraper and investor data pipeline",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-17T00:01:53.500Z",
+    "filePath": "daas/2026-12-17-automated-real-estate-property-listings-scraper-and-investor-data-pipeline.md",
+    "wordCount": 1035,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "build custom web crawling infrastructure without blocking and cloudflare bans",

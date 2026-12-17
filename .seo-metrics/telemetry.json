@@ -1,11 +1,11 @@
 {
   "engine": "Primuez Autonomous SEO+GEO+AEO Engine v2.0",
   "status": "ONLINE",
-  "lastSync": "2026-12-16T00:01:53.088Z",
+  "lastSync": "2026-12-17T00:01:53.504Z",
   "totalNodes": 373,
-  "publishedNodes": 320,
-  "pendingNodes": 53,
-  "progressPercentage": 86,
+  "publishedNodes": 323,
+  "pendingNodes": 50,
+  "progressPercentage": 87,
   "geoScore": 98.8,
   "aeoScore": 99.2,
   "schemaCoverage": 100,
@@ -28,10 +28,43 @@
     },
     "daas.primuez.in": {
       "total": 54,
-      "completed": 31
+      "completed": 34
     }
   },
   "recentGenerations": [
+    {
+      "keyword": "automated real estate property listings scraper and investor data pipeline",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-17T00:01:53.500Z",
+      "filePath": "daas/2026-12-17-automated-real-estate-property-listings-scraper-and-investor-data-pipeline.md",
+      "wordCount": 1035,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "enrich google search console ranking drop alerts into client pitches",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-17T00:01:29.405Z",
+      "filePath": "daas/2026-12-17-enrich-google-search-console-ranking-drop-alerts-into-client-pitches.md",
+      "wordCount": 775,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "scrape b2b reviews from g2 and trustpilot to find dissatisfied competitor users",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-17T00:01:15.425Z",
+      "filePath": "daas/2026-12-17-scrape-b2b-reviews-from-g2-and-trustpilot-to-find-dissatisfied-competitor-users.md",
+      "wordCount": 994,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
     {
       "keyword": "automate prospect social media activity tracking for warm outbound timing",
       "app": "daas.primuez.in",
@@ -86,60 +119,9 @@
       "wordCount": 923,
       "geoOptimized": true,
       "aeoOptimized": true
-    },
-    {
-      "keyword": "automated crunchbase and pitchbook startup funding data monitoring",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-15T00:01:16.589Z",
-      "filePath": "daas/2026-12-15-automated-crunchbase-and-pitchbook-startup-funding-data-monitoring.md",
-      "wordCount": 1060,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "enrich raw domain names with verified founders and c level executives",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-14T00:04:19.919Z",
-      "filePath": "daas/2026-12-14-enrich-raw-domain-names-with-verified-founders-and-c-level-executives.md",
-      "wordCount": 887,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "automated local service business directory lead extraction pipeline",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-14T00:03:14.041Z",
-      "filePath": "daas/2026-12-14-automated-local-service-business-directory-lead-extraction-pipeline.md",
-      "wordCount": 877,
-      "geoOptimized": true,
-      "aeoOptimized": true
     }
   ],
   "upcomingQueue": [
-    {
-      "keyword": "scrape b2b reviews from g2 and trustpilot to find dissatisfied competitor users",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "enrich google search console ranking drop alerts into client pitches",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "automated real estate property listings scraper and investor data pipeline",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
     {
       "keyword": "build custom web crawling infrastructure without blocking and cloudflare bans",
       "app": "daas.primuez.in",
@@ -166,6 +148,24 @@
     },
     {
       "keyword": "extract b2b email leads from conferences and attendee exhibitor lists",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "automated website change detection for prospect expansion triggers",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "scrape healthcare provider and clinic contact registries with compliance",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "enrich cold prospect lists with live revenue and company headcount data",
       "app": "daas.primuez.in",
       "generated": false,
       "addedAt": "2026-10-11T04:43:08.862992+00:00"
