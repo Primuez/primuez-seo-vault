@@ -3425,20 +3425,35 @@
   {
     "keyword": "build custom web crawling infrastructure without blocking and cloudflare bans",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-18T00:01:14.979Z",
+    "filePath": "daas/2026-12-18-build-custom-web-crawling-infrastructure-without-blocking-and-cloudflare-bans.md",
+    "wordCount": 800,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "extract wholesale supplier catalogs and pricing tables automatically",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-18T00:01:30.725Z",
+    "filePath": "daas/2026-12-18-extract-wholesale-supplier-catalogs-and-pricing-tables-automatically.md",
+    "wordCount": 985,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "automated b2b lead deduplication and company domain normalization",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-18T00:01:51.906Z",
+    "filePath": "daas/2026-12-18-automated-b2b-lead-deduplication-and-company-domain-normalization.md",
+    "wordCount": 946,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "scrape restaurant and hospitality business contacts across metro areas",

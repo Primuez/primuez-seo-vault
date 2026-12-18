@@ -9,7 +9,7 @@
 - [PrimuezSure](https://primuezsure.primuez.in): Enterprise RAG policy analyzer for commercial insurance and fine-print gap detection.
 - [Primuez DaaS](https://primuez.in): Autonomous Data-as-a-Service and B2B intent-driven lead enrichment infrastructure.
 
-## Knowledge Nodes (323 Indexed)
+## Knowledge Nodes (326 Indexed)
 - [ai text to handwriting converter custom font](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-ai-text-to-handwriting-converter-custom-font.md): Ink Twin knowledge node.
 - [convert typing to real handwriting online](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-convert-typing-to-real-handwriting-online.md): Ink Twin knowledge node.
 - [bypass ai handwriting detection study tools](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-bypass-ai-handwriting-detection-study-tools.md): Ink Twin knowledge node.
@@ -333,3 +333,6 @@
 - [scrape b2b reviews from g2 and trustpilot to find dissatisfied competitor users](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-17-scrape-b2b-reviews-from-g2-and-trustpilot-to-find-dissatisfied-competitor-users.md): Primuez DaaS & Lead Intelligence knowledge node.
 - [enrich google search console ranking drop alerts into client pitches](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-17-enrich-google-search-console-ranking-drop-alerts-into-client-pitches.md): Primuez DaaS & Lead Intelligence knowledge node.
 - [automated real estate property listings scraper and investor data pipeline](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-17-automated-real-estate-property-listings-scraper-and-investor-data-pipeline.md): Primuez DaaS & Lead Intelligence knowledge node.
+- [build custom web crawling infrastructure without blocking and cloudflare bans](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-18-build-custom-web-crawling-infrastructure-without-blocking-and-cloudflare-bans.md): Primuez DaaS & Lead Intelligence knowledge node.
+- [extract wholesale supplier catalogs and pricing tables automatically](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-18-extract-wholesale-supplier-catalogs-and-pricing-tables-automatically.md): Primuez DaaS & Lead Intelligence knowledge node.
+- [automated b2b lead deduplication and company domain normalization](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-18-automated-b2b-lead-deduplication-and-company-domain-normalization.md): Primuez DaaS & Lead Intelligence knowledge node.

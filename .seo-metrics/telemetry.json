@@ -1,10 +1,10 @@
 {
   "engine": "Primuez Autonomous SEO+GEO+AEO Engine v2.0",
   "status": "ONLINE",
-  "lastSync": "2026-12-17T00:01:53.504Z",
+  "lastSync": "2026-12-18T00:01:51.910Z",
   "totalNodes": 373,
-  "publishedNodes": 323,
-  "pendingNodes": 50,
+  "publishedNodes": 326,
+  "pendingNodes": 47,
   "progressPercentage": 87,
   "geoScore": 98.8,
   "aeoScore": 99.2,
@@ -28,10 +28,43 @@
     },
     "daas.primuez.in": {
       "total": 54,
-      "completed": 34
+      "completed": 37
     }
   },
   "recentGenerations": [
+    {
+      "keyword": "automated b2b lead deduplication and company domain normalization",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-18T00:01:51.906Z",
+      "filePath": "daas/2026-12-18-automated-b2b-lead-deduplication-and-company-domain-normalization.md",
+      "wordCount": 946,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "extract wholesale supplier catalogs and pricing tables automatically",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-18T00:01:30.725Z",
+      "filePath": "daas/2026-12-18-extract-wholesale-supplier-catalogs-and-pricing-tables-automatically.md",
+      "wordCount": 985,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "build custom web crawling infrastructure without blocking and cloudflare bans",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-18T00:01:14.979Z",
+      "filePath": "daas/2026-12-18-build-custom-web-crawling-infrastructure-without-blocking-and-cloudflare-bans.md",
+      "wordCount": 800,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
     {
       "keyword": "automated real estate property listings scraper and investor data pipeline",
       "app": "daas.primuez.in",
@@ -86,60 +119,9 @@
       "wordCount": 1012,
       "geoOptimized": true,
       "aeoOptimized": true
-    },
-    {
-      "keyword": "extract b2b leads from clutch upwork and fiverr agency directories",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-16T00:01:22.193Z",
-      "filePath": "daas/2026-12-16-extract-b2b-leads-from-clutch-upwork-and-fiverr-agency-directories.md",
-      "wordCount": 986,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "build automated job board scraper to detect active agency hiring needs",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-15T00:01:55.238Z",
-      "filePath": "daas/2026-12-15-build-automated-job-board-scraper-to-detect-active-agency-hiring-needs.md",
-      "wordCount": 856,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "scrape verified email addresses with zero bounce rate verification",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-15T00:01:40.422Z",
-      "filePath": "daas/2026-12-15-scrape-verified-email-addresses-with-zero-bounce-rate-verification.md",
-      "wordCount": 923,
-      "geoOptimized": true,
-      "aeoOptimized": true
     }
   ],
   "upcomingQueue": [
-    {
-      "keyword": "build custom web crawling infrastructure without blocking and cloudflare bans",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "extract wholesale supplier catalogs and pricing tables automatically",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "automated b2b lead deduplication and company domain normalization",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
     {
       "keyword": "scrape restaurant and hospitality business contacts across metro areas",
       "app": "daas.primuez.in",
@@ -166,6 +148,24 @@
     },
     {
       "keyword": "enrich cold prospect lists with live revenue and company headcount data",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "automated product review scraping for b2b consumer sentiment analysis",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "scrape public procurement bids and government contract tender portals",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "enrich sales leads with verified phone numbers using waterfall api lookup",
       "app": "daas.primuez.in",
       "generated": false,
       "addedAt": "2026-10-11T04:43:08.862992+00:00"
