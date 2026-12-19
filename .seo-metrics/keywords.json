@@ -3458,20 +3458,35 @@
   {
     "keyword": "scrape restaurant and hospitality business contacts across metro areas",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-19T00:01:29.132Z",
+    "filePath": "daas/2026-12-19-scrape-restaurant-and-hospitality-business-contacts-across-metro-areas.md",
+    "wordCount": 795,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "extract b2b email leads from conferences and attendee exhibitor lists",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-19T00:01:39.884Z",
+    "filePath": "daas/2026-12-19-extract-b2b-email-leads-from-conferences-and-attendee-exhibitor-lists.md",
+    "wordCount": 951,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "automated website change detection for prospect expansion triggers",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-19T00:01:56.292Z",
+    "filePath": "daas/2026-12-19-automated-website-change-detection-for-prospect-expansion-triggers.md",
+    "wordCount": 991,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "scrape healthcare provider and clinic contact registries with compliance",
