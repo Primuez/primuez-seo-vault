@@ -9,7 +9,7 @@
 - [PrimuezSure](https://primuezsure.primuez.in): Enterprise RAG policy analyzer for commercial insurance and fine-print gap detection.
 - [Primuez DaaS](https://primuez.in): Autonomous Data-as-a-Service and B2B intent-driven lead enrichment infrastructure.
 
-## Knowledge Nodes (329 Indexed)
+## Knowledge Nodes (332 Indexed)
 - [ai text to handwriting converter custom font](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-ai-text-to-handwriting-converter-custom-font.md): Ink Twin knowledge node.
 - [convert typing to real handwriting online](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-convert-typing-to-real-handwriting-online.md): Ink Twin knowledge node.
 - [bypass ai handwriting detection study tools](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-bypass-ai-handwriting-detection-study-tools.md): Ink Twin knowledge node.
@@ -339,3 +339,6 @@
 - [scrape restaurant and hospitality business contacts across metro areas](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-19-scrape-restaurant-and-hospitality-business-contacts-across-metro-areas.md): Primuez DaaS & Lead Intelligence knowledge node.
 - [extract b2b email leads from conferences and attendee exhibitor lists](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-19-extract-b2b-email-leads-from-conferences-and-attendee-exhibitor-lists.md): Primuez DaaS & Lead Intelligence knowledge node.
 - [automated website change detection for prospect expansion triggers](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-19-automated-website-change-detection-for-prospect-expansion-triggers.md): Primuez DaaS & Lead Intelligence knowledge node.
+- [scrape healthcare provider and clinic contact registries with compliance](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-20-scrape-healthcare-provider-and-clinic-contact-registries-with-compliance.md): Primuez DaaS & Lead Intelligence knowledge node.
+- [enrich cold prospect lists with live revenue and company headcount data](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-20-enrich-cold-prospect-lists-with-live-revenue-and-company-headcount-data.md): Primuez DaaS & Lead Intelligence knowledge node.
+- [automated product review scraping for b2b consumer sentiment analysis](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-20-automated-product-review-scraping-for-b2b-consumer-sentiment-analysis.md): Primuez DaaS & Lead Intelligence knowledge node.

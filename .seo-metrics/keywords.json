@@ -3491,20 +3491,35 @@
   {
     "keyword": "scrape healthcare provider and clinic contact registries with compliance",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-20T00:01:14.849Z",
+    "filePath": "daas/2026-12-20-scrape-healthcare-provider-and-clinic-contact-registries-with-compliance.md",
+    "wordCount": 1032,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "enrich cold prospect lists with live revenue and company headcount data",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-20T00:01:36.090Z",
+    "filePath": "daas/2026-12-20-enrich-cold-prospect-lists-with-live-revenue-and-company-headcount-data.md",
+    "wordCount": 833,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "automated product review scraping for b2b consumer sentiment analysis",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-20T00:01:53.442Z",
+    "filePath": "daas/2026-12-20-automated-product-review-scraping-for-b2b-consumer-sentiment-analysis.md",
+    "wordCount": 967,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "scrape public procurement bids and government contract tender portals",

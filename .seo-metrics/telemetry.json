@@ -1,11 +1,11 @@
 {
   "engine": "Primuez Autonomous SEO+GEO+AEO Engine v2.0",
   "status": "ONLINE",
-  "lastSync": "2026-12-19T00:01:56.299Z",
+  "lastSync": "2026-12-20T00:01:53.450Z",
   "totalNodes": 373,
-  "publishedNodes": 329,
-  "pendingNodes": 44,
-  "progressPercentage": 88,
+  "publishedNodes": 332,
+  "pendingNodes": 41,
+  "progressPercentage": 89,
   "geoScore": 98.8,
   "aeoScore": 99.2,
   "schemaCoverage": 100,
@@ -28,10 +28,43 @@
     },
     "daas.primuez.in": {
       "total": 54,
-      "completed": 40
+      "completed": 43
     }
   },
   "recentGenerations": [
+    {
+      "keyword": "automated product review scraping for b2b consumer sentiment analysis",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-20T00:01:53.442Z",
+      "filePath": "daas/2026-12-20-automated-product-review-scraping-for-b2b-consumer-sentiment-analysis.md",
+      "wordCount": 967,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "enrich cold prospect lists with live revenue and company headcount data",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-20T00:01:36.090Z",
+      "filePath": "daas/2026-12-20-enrich-cold-prospect-lists-with-live-revenue-and-company-headcount-data.md",
+      "wordCount": 833,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "scrape healthcare provider and clinic contact registries with compliance",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-20T00:01:14.849Z",
+      "filePath": "daas/2026-12-20-scrape-healthcare-provider-and-clinic-contact-registries-with-compliance.md",
+      "wordCount": 1032,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
     {
       "keyword": "automated website change detection for prospect expansion triggers",
       "app": "daas.primuez.in",
@@ -86,60 +119,9 @@
       "wordCount": 985,
       "geoOptimized": true,
       "aeoOptimized": true
-    },
-    {
-      "keyword": "build custom web crawling infrastructure without blocking and cloudflare bans",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-18T00:01:14.979Z",
-      "filePath": "daas/2026-12-18-build-custom-web-crawling-infrastructure-without-blocking-and-cloudflare-bans.md",
-      "wordCount": 800,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "automated real estate property listings scraper and investor data pipeline",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-17T00:01:53.500Z",
-      "filePath": "daas/2026-12-17-automated-real-estate-property-listings-scraper-and-investor-data-pipeline.md",
-      "wordCount": 1035,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "enrich google search console ranking drop alerts into client pitches",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-17T00:01:29.405Z",
-      "filePath": "daas/2026-12-17-enrich-google-search-console-ranking-drop-alerts-into-client-pitches.md",
-      "wordCount": 775,
-      "geoOptimized": true,
-      "aeoOptimized": true
     }
   ],
   "upcomingQueue": [
-    {
-      "keyword": "scrape healthcare provider and clinic contact registries with compliance",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "enrich cold prospect lists with live revenue and company headcount data",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "automated product review scraping for b2b consumer sentiment analysis",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
     {
       "keyword": "scrape public procurement bids and government contract tender portals",
       "app": "daas.primuez.in",
@@ -166,6 +148,24 @@
     },
     {
       "keyword": "automated verification of business physical address and phone via google places",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "extract executive team organizational charts from company about pages",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "automated manufacturing factory and supplier directory scraper",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "build b2b lead pipeline for digital marketing agencies seeking local clients",
       "app": "daas.primuez.in",
       "generated": false,
       "addedAt": "2026-10-11T04:43:08.862992+00:00"
