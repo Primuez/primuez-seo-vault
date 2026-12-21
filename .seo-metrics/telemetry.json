@@ -1,11 +1,11 @@
 {
   "engine": "Primuez Autonomous SEO+GEO+AEO Engine v2.0",
   "status": "ONLINE",
-  "lastSync": "2026-12-20T00:01:53.450Z",
+  "lastSync": "2026-12-21T00:02:00.037Z",
   "totalNodes": 373,
-  "publishedNodes": 332,
-  "pendingNodes": 41,
-  "progressPercentage": 89,
+  "publishedNodes": 335,
+  "pendingNodes": 38,
+  "progressPercentage": 90,
   "geoScore": 98.8,
   "aeoScore": 99.2,
   "schemaCoverage": 100,
@@ -28,10 +28,43 @@
     },
     "daas.primuez.in": {
       "total": 54,
-      "completed": 43
+      "completed": 46
     }
   },
   "recentGenerations": [
+    {
+      "keyword": "build autonomous intent discovery pipeline from reddit and forum discussions",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-21T00:02:00.030Z",
+      "filePath": "daas/2026-12-21-build-autonomous-intent-discovery-pipeline-from-reddit-and-forum-discussions.md",
+      "wordCount": 809,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "enrich sales leads with verified phone numbers using waterfall api lookup",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-21T00:01:41.814Z",
+      "filePath": "daas/2026-12-21-enrich-sales-leads-with-verified-phone-numbers-using-waterfall-api-lookup.md",
+      "wordCount": 1042,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "scrape public procurement bids and government contract tender portals",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-21T00:01:20.970Z",
+      "filePath": "daas/2026-12-21-scrape-public-procurement-bids-and-government-contract-tender-portals.md",
+      "wordCount": 987,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
     {
       "keyword": "automated product review scraping for b2b consumer sentiment analysis",
       "app": "daas.primuez.in",
@@ -86,60 +119,9 @@
       "wordCount": 951,
       "geoOptimized": true,
       "aeoOptimized": true
-    },
-    {
-      "keyword": "scrape restaurant and hospitality business contacts across metro areas",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-19T00:01:29.132Z",
-      "filePath": "daas/2026-12-19-scrape-restaurant-and-hospitality-business-contacts-across-metro-areas.md",
-      "wordCount": 795,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "automated b2b lead deduplication and company domain normalization",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-18T00:01:51.906Z",
-      "filePath": "daas/2026-12-18-automated-b2b-lead-deduplication-and-company-domain-normalization.md",
-      "wordCount": 946,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "extract wholesale supplier catalogs and pricing tables automatically",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-18T00:01:30.725Z",
-      "filePath": "daas/2026-12-18-extract-wholesale-supplier-catalogs-and-pricing-tables-automatically.md",
-      "wordCount": 985,
-      "geoOptimized": true,
-      "aeoOptimized": true
     }
   ],
   "upcomingQueue": [
-    {
-      "keyword": "scrape public procurement bids and government contract tender portals",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "enrich sales leads with verified phone numbers using waterfall api lookup",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "build autonomous intent discovery pipeline from reddit and forum discussions",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
     {
       "keyword": "scrape commercial real estate lease availability data for logistics clients",
       "app": "daas.primuez.in",
@@ -166,6 +148,24 @@
     },
     {
       "keyword": "build b2b lead pipeline for digital marketing agencies seeking local clients",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "scrape lawyer and accounting firm directories across all 50 states",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "automated export of cleaned lead lists to google sheets and notion",
+      "app": "daas.primuez.in",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "build high leverage b2b data feed for algorithmic investment analysis",
       "app": "daas.primuez.in",
       "generated": false,
       "addedAt": "2026-10-11T04:43:08.862992+00:00"

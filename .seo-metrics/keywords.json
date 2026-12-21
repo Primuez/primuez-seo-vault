@@ -3524,20 +3524,35 @@
   {
     "keyword": "scrape public procurement bids and government contract tender portals",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-21T00:01:20.970Z",
+    "filePath": "daas/2026-12-21-scrape-public-procurement-bids-and-government-contract-tender-portals.md",
+    "wordCount": 987,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "enrich sales leads with verified phone numbers using waterfall api lookup",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-21T00:01:41.814Z",
+    "filePath": "daas/2026-12-21-enrich-sales-leads-with-verified-phone-numbers-using-waterfall-api-lookup.md",
+    "wordCount": 1042,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "build autonomous intent discovery pipeline from reddit and forum discussions",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-21T00:02:00.030Z",
+    "filePath": "daas/2026-12-21-build-autonomous-intent-discovery-pipeline-from-reddit-and-forum-discussions.md",
+    "wordCount": 809,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "scrape commercial real estate lease availability data for logistics clients",
