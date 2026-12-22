@@ -3557,20 +3557,35 @@
   {
     "keyword": "scrape commercial real estate lease availability data for logistics clients",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-22T00:01:20.728Z",
+    "filePath": "daas/2026-12-22-scrape-commercial-real-estate-lease-availability-data-for-logistics-clients.md",
+    "wordCount": 1024,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "automated verification of business physical address and phone via google places",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-22T00:01:40.217Z",
+    "filePath": "daas/2026-12-22-automated-verification-of-business-physical-address-and-phone-via-google-places.md",
+    "wordCount": 793,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "extract executive team organizational charts from company about pages",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-22T00:02:02.041Z",
+    "filePath": "daas/2026-12-22-extract-executive-team-organizational-charts-from-company-about-pages.md",
+    "wordCount": 1005,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "automated manufacturing factory and supplier directory scraper",

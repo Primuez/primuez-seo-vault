@@ -9,7 +9,7 @@
 - [PrimuezSure](https://primuezsure.primuez.in): Enterprise RAG policy analyzer for commercial insurance and fine-print gap detection.
 - [Primuez DaaS](https://primuez.in): Autonomous Data-as-a-Service and B2B intent-driven lead enrichment infrastructure.
 
-## Knowledge Nodes (335 Indexed)
+## Knowledge Nodes (338 Indexed)
 - [ai text to handwriting converter custom font](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-ai-text-to-handwriting-converter-custom-font.md): Ink Twin knowledge node.
 - [convert typing to real handwriting online](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-convert-typing-to-real-handwriting-online.md): Ink Twin knowledge node.
 - [bypass ai handwriting detection study tools](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-bypass-ai-handwriting-detection-study-tools.md): Ink Twin knowledge node.
@@ -345,3 +345,6 @@
 - [scrape public procurement bids and government contract tender portals](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-21-scrape-public-procurement-bids-and-government-contract-tender-portals.md): Primuez DaaS & Lead Intelligence knowledge node.
 - [enrich sales leads with verified phone numbers using waterfall api lookup](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-21-enrich-sales-leads-with-verified-phone-numbers-using-waterfall-api-lookup.md): Primuez DaaS & Lead Intelligence knowledge node.
 - [build autonomous intent discovery pipeline from reddit and forum discussions](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-21-build-autonomous-intent-discovery-pipeline-from-reddit-and-forum-discussions.md): Primuez DaaS & Lead Intelligence knowledge node.
+- [scrape commercial real estate lease availability data for logistics clients](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-22-scrape-commercial-real-estate-lease-availability-data-for-logistics-clients.md): Primuez DaaS & Lead Intelligence knowledge node.
+- [automated verification of business physical address and phone via google places](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-22-automated-verification-of-business-physical-address-and-phone-via-google-places.md): Primuez DaaS & Lead Intelligence knowledge node.
+- [extract executive team organizational charts from company about pages](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-22-extract-executive-team-organizational-charts-from-company-about-pages.md): Primuez DaaS & Lead Intelligence knowledge node.
