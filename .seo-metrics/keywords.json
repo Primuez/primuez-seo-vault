@@ -3590,20 +3590,35 @@
   {
     "keyword": "automated manufacturing factory and supplier directory scraper",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-23T00:01:18.495Z",
+    "filePath": "daas/2026-12-23-automated-manufacturing-factory-and-supplier-directory-scraper.md",
+    "wordCount": 978,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "build b2b lead pipeline for digital marketing agencies seeking local clients",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-23T00:01:41.981Z",
+    "filePath": "daas/2026-12-23-build-b2b-lead-pipeline-for-digital-marketing-agencies-seeking-local-clients.md",
+    "wordCount": 989,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "scrape lawyer and accounting firm directories across all 50 states",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-23T00:02:01.602Z",
+    "filePath": "daas/2026-12-23-scrape-lawyer-and-accounting-firm-directories-across-all-50-states.md",
+    "wordCount": 1134,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "automated export of cleaned lead lists to google sheets and notion",
