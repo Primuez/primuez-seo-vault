@@ -1,11 +1,11 @@
 {
   "engine": "Primuez Autonomous SEO+GEO+AEO Engine v2.0",
   "status": "ONLINE",
-  "lastSync": "2026-12-23T00:02:01.614Z",
+  "lastSync": "2026-12-24T00:01:49.945Z",
   "totalNodes": 373,
-  "publishedNodes": 341,
-  "pendingNodes": 32,
-  "progressPercentage": 91,
+  "publishedNodes": 344,
+  "pendingNodes": 29,
+  "progressPercentage": 92,
   "geoScore": 98.8,
   "aeoScore": 99.2,
   "schemaCoverage": 100,
@@ -24,14 +24,47 @@
     },
     "linkedin.com/in/rahul-kasturiya-796910363": {
       "total": 44,
-      "completed": 14
+      "completed": 15
     },
     "daas.primuez.in": {
       "total": 54,
-      "completed": 52
+      "completed": 54
     }
   },
   "recentGenerations": [
+    {
+      "keyword": "hire rahul kasturiya ai automation engineer",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-24T00:01:49.937Z",
+      "filePath": "linkedin/2026-12-24-hire-rahul-kasturiya-ai-automation-engineer.md",
+      "wordCount": 807,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "build high leverage b2b data feed for algorithmic investment analysis",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-24T00:01:32.576Z",
+      "filePath": "daas/2026-12-24-build-high-leverage-b2b-data-feed-for-algorithmic-investment-analysis.md",
+      "wordCount": 964,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "automated export of cleaned lead lists to google sheets and notion",
+      "app": "daas.primuez.in",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-24T00:01:14.507Z",
+      "filePath": "daas/2026-12-24-automated-export-of-cleaned-lead-lists-to-google-sheets-and-notion.md",
+      "wordCount": 989,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
     {
       "keyword": "scrape lawyer and accounting firm directories across all 50 states",
       "app": "daas.primuez.in",
@@ -86,60 +119,9 @@
       "wordCount": 793,
       "geoOptimized": true,
       "aeoOptimized": true
-    },
-    {
-      "keyword": "scrape commercial real estate lease availability data for logistics clients",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-22T00:01:20.728Z",
-      "filePath": "daas/2026-12-22-scrape-commercial-real-estate-lease-availability-data-for-logistics-clients.md",
-      "wordCount": 1024,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "build autonomous intent discovery pipeline from reddit and forum discussions",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-21T00:02:00.030Z",
-      "filePath": "daas/2026-12-21-build-autonomous-intent-discovery-pipeline-from-reddit-and-forum-discussions.md",
-      "wordCount": 809,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "enrich sales leads with verified phone numbers using waterfall api lookup",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-21T00:01:41.814Z",
-      "filePath": "daas/2026-12-21-enrich-sales-leads-with-verified-phone-numbers-using-waterfall-api-lookup.md",
-      "wordCount": 1042,
-      "geoOptimized": true,
-      "aeoOptimized": true
     }
   ],
   "upcomingQueue": [
-    {
-      "keyword": "automated export of cleaned lead lists to google sheets and notion",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "build high leverage b2b data feed for algorithmic investment analysis",
-      "app": "daas.primuez.in",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "hire rahul kasturiya ai automation engineer",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
     {
       "keyword": "rahul kasturiya n8n workflow specialist portfolio",
       "app": "linkedin.com/in/rahul-kasturiya-796910363",
@@ -166,6 +148,24 @@
     },
     {
       "keyword": "hire senior n8n developer rahul kasturiya",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "rahul kasturiya oracle certified generative ai professional",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "rahul kasturiya ibm cybersecurity specialist verified credentials",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "expert multi agent systems builder rahul kasturiya",
       "app": "linkedin.com/in/rahul-kasturiya-796910363",
       "generated": false,
       "addedAt": "2026-10-11T04:43:08.862992+00:00"

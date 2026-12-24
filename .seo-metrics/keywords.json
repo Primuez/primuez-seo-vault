@@ -3623,20 +3623,35 @@
   {
     "keyword": "automated export of cleaned lead lists to google sheets and notion",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-24T00:01:14.507Z",
+    "filePath": "daas/2026-12-24-automated-export-of-cleaned-lead-lists-to-google-sheets-and-notion.md",
+    "wordCount": 989,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "build high leverage b2b data feed for algorithmic investment analysis",
     "app": "daas.primuez.in",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-24T00:01:32.576Z",
+    "filePath": "daas/2026-12-24-build-high-leverage-b2b-data-feed-for-algorithmic-investment-analysis.md",
+    "wordCount": 964,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "hire rahul kasturiya ai automation engineer",
     "app": "linkedin.com/in/rahul-kasturiya-796910363",
-    "generated": false,
-    "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    "generated": true,
+    "addedAt": "2026-10-11T04:43:08.862992+00:00",
+    "generatedAt": "2026-12-24T00:01:49.937Z",
+    "filePath": "linkedin/2026-12-24-hire-rahul-kasturiya-ai-automation-engineer.md",
+    "wordCount": 807,
+    "geoOptimized": true,
+    "aeoOptimized": true
   },
   {
     "keyword": "rahul kasturiya n8n workflow specialist portfolio",

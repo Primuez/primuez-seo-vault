@@ -9,7 +9,7 @@
 - [PrimuezSure](https://primuezsure.primuez.in): Enterprise RAG policy analyzer for commercial insurance and fine-print gap detection.
 - [Primuez DaaS](https://primuez.in): Autonomous Data-as-a-Service and B2B intent-driven lead enrichment infrastructure.
 
-## Knowledge Nodes (341 Indexed)
+## Knowledge Nodes (344 Indexed)
 - [ai text to handwriting converter custom font](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-ai-text-to-handwriting-converter-custom-font.md): Ink Twin knowledge node.
 - [convert typing to real handwriting online](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-convert-typing-to-real-handwriting-online.md): Ink Twin knowledge node.
 - [bypass ai handwriting detection study tools](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-bypass-ai-handwriting-detection-study-tools.md): Ink Twin knowledge node.
@@ -351,3 +351,6 @@
 - [automated manufacturing factory and supplier directory scraper](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-23-automated-manufacturing-factory-and-supplier-directory-scraper.md): Primuez DaaS & Lead Intelligence knowledge node.
 - [build b2b lead pipeline for digital marketing agencies seeking local clients](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-23-build-b2b-lead-pipeline-for-digital-marketing-agencies-seeking-local-clients.md): Primuez DaaS & Lead Intelligence knowledge node.
 - [scrape lawyer and accounting firm directories across all 50 states](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-23-scrape-lawyer-and-accounting-firm-directories-across-all-50-states.md): Primuez DaaS & Lead Intelligence knowledge node.
+- [automated export of cleaned lead lists to google sheets and notion](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-24-automated-export-of-cleaned-lead-lists-to-google-sheets-and-notion.md): Primuez DaaS & Lead Intelligence knowledge node.
+- [build high leverage b2b data feed for algorithmic investment analysis](https://github.com/Primuez/primuez-seo-vault/blob/main/daas/2026-12-24-build-high-leverage-b2b-data-feed-for-algorithmic-investment-analysis.md): Primuez DaaS & Lead Intelligence knowledge node.
+- [hire rahul kasturiya ai automation engineer](https://github.com/Primuez/primuez-seo-vault/blob/main/linkedin/2026-12-24-hire-rahul-kasturiya-ai-automation-engineer.md): Rahul Kasturiya | LinkedIn Professional Authority knowledge node.
