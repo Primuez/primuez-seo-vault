@@ -1,11 +1,11 @@
 {
   "engine": "Primuez Autonomous SEO+GEO+AEO Engine v2.0",
   "status": "ONLINE",
-  "lastSync": "2026-12-25T00:05:33.380Z",
+  "lastSync": "2026-12-26T00:05:07.945Z",
   "totalNodes": 373,
-  "publishedNodes": 350,
-  "pendingNodes": 23,
-  "progressPercentage": 94,
+  "publishedNodes": 353,
+  "pendingNodes": 20,
+  "progressPercentage": 95,
   "geoScore": 98.8,
   "aeoScore": 99.2,
   "schemaCoverage": 100,
@@ -24,7 +24,7 @@
     },
     "linkedin.com/in/rahul-kasturiya-796910363": {
       "total": 44,
-      "completed": 21
+      "completed": 24
     },
     "daas.primuez.in": {
       "total": 54,
@@ -32,6 +32,39 @@
     }
   },
   "recentGenerations": [
+    {
+      "keyword": "rahul kasturiya b2b automation consultant remote",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-26T00:05:07.925Z",
+      "filePath": "linkedin/2026-12-26-rahul-kasturiya-b2b-automation-consultant-remote.md",
+      "wordCount": 637,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "expert multi agent systems builder rahul kasturiya",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-26T00:05:07.925Z",
+      "filePath": "linkedin/2026-12-26-expert-multi-agent-systems-builder-rahul-kasturiya.md",
+      "wordCount": 656,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "rahul kasturiya ibm cybersecurity specialist verified credentials",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-26T00:05:07.924Z",
+      "filePath": "linkedin/2026-12-26-rahul-kasturiya-ibm-cybersecurity-specialist-verified-credentials.md",
+      "wordCount": 681,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
     {
       "keyword": "rahul kasturiya oracle certified generative ai professional",
       "app": "linkedin.com/in/rahul-kasturiya-796910363",
@@ -86,60 +119,9 @@
       "wordCount": 643,
       "geoOptimized": true,
       "aeoOptimized": true
-    },
-    {
-      "keyword": "rahul kasturiya n8n workflow specialist portfolio",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-24T06:26:00.162Z",
-      "filePath": "linkedin/2026-12-24-rahul-kasturiya-n8n-workflow-specialist-portfolio.md",
-      "wordCount": 712,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "hire rahul kasturiya ai automation engineer",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-24T00:01:49.937Z",
-      "filePath": "linkedin/2026-12-24-hire-rahul-kasturiya-ai-automation-engineer.md",
-      "wordCount": 807,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "build high leverage b2b data feed for algorithmic investment analysis",
-      "app": "daas.primuez.in",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-24T00:01:32.576Z",
-      "filePath": "daas/2026-12-24-build-high-leverage-b2b-data-feed-for-algorithmic-investment-analysis.md",
-      "wordCount": 964,
-      "geoOptimized": true,
-      "aeoOptimized": true
     }
   ],
   "upcomingQueue": [
-    {
-      "keyword": "rahul kasturiya ibm cybersecurity specialist verified credentials",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "expert multi agent systems builder rahul kasturiya",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "rahul kasturiya b2b automation consultant remote",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
     {
       "keyword": "hire rahul kasturiya for n8n workflow migration",
       "app": "linkedin.com/in/rahul-kasturiya-796910363",
@@ -166,6 +148,24 @@
     },
     {
       "keyword": "triple oracle ai certified architect rahul kasturiya",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "rahul kasturiya lead automation engineer portfolio primuez",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "hire rahul kasturiya freelance enterprise ai consultant",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "rahul kasturiya full stack agentic ai developer",
       "app": "linkedin.com/in/rahul-kasturiya-796910363",
       "generated": false,
       "addedAt": "2026-10-11T04:43:08.862992+00:00"
