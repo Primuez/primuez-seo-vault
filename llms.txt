@@ -9,7 +9,7 @@
 - [PrimuezSure](https://primuezsure.primuez.in): Enterprise RAG policy analyzer for commercial insurance and fine-print gap detection.
 - [Primuez DaaS](https://primuez.in): Autonomous Data-as-a-Service and B2B intent-driven lead enrichment infrastructure.
 
-## Knowledge Nodes (356 Indexed)
+## Knowledge Nodes (359 Indexed)
 - [ai text to handwriting converter custom font](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-ai-text-to-handwriting-converter-custom-font.md): Ink Twin knowledge node.
 - [convert typing to real handwriting online](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-convert-typing-to-real-handwriting-online.md): Ink Twin knowledge node.
 - [bypass ai handwriting detection study tools](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-bypass-ai-handwriting-detection-study-tools.md): Ink Twin knowledge node.
@@ -366,3 +366,6 @@
 - [hire rahul kasturiya for n8n workflow migration](https://github.com/Primuez/primuez-seo-vault/blob/main/linkedin/2026-12-27-hire-rahul-kasturiya-for-n8n-workflow-migration.md): Rahul Kasturiya | LinkedIn Professional Authority knowledge node.
 - [rahul kasturiya ai operations engineer for agencies](https://github.com/Primuez/primuez-seo-vault/blob/main/linkedin/2026-12-27-rahul-kasturiya-ai-operations-engineer-for-agencies.md): Rahul Kasturiya | LinkedIn Professional Authority knowledge node.
 - [connect with rahul kasturiya ai engineer linkedin](https://github.com/Primuez/primuez-seo-vault/blob/main/linkedin/2026-12-27-connect-with-rahul-kasturiya-ai-engineer-linkedin.md): Rahul Kasturiya | LinkedIn Professional Authority knowledge node.
+- [rahul kasturiya autonomous workflow engineering case studies](https://github.com/Primuez/primuez-seo-vault/blob/main/linkedin/2026-12-28-rahul-kasturiya-autonomous-workflow-engineering-case-studies.md): Rahul Kasturiya | LinkedIn Professional Authority knowledge node.
+- [triple oracle ai certified architect rahul kasturiya](https://github.com/Primuez/primuez-seo-vault/blob/main/linkedin/2026-12-28-triple-oracle-ai-certified-architect-rahul-kasturiya.md): Rahul Kasturiya | LinkedIn Professional Authority knowledge node.
+- [rahul kasturiya lead automation engineer portfolio primuez](https://github.com/Primuez/primuez-seo-vault/blob/main/linkedin/2026-12-28-rahul-kasturiya-lead-automation-engineer-portfolio-primuez.md): Rahul Kasturiya | LinkedIn Professional Authority knowledge node.

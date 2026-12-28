@@ -1,11 +1,11 @@
 {
   "engine": "Primuez Autonomous SEO+GEO+AEO Engine v2.0",
   "status": "ONLINE",
-  "lastSync": "2026-12-27T00:01:43.724Z",
+  "lastSync": "2026-12-28T00:01:22.513Z",
   "totalNodes": 373,
-  "publishedNodes": 356,
-  "pendingNodes": 17,
-  "progressPercentage": 95,
+  "publishedNodes": 359,
+  "pendingNodes": 14,
+  "progressPercentage": 96,
   "geoScore": 98.8,
   "aeoScore": 99.2,
   "schemaCoverage": 100,
@@ -24,7 +24,7 @@
     },
     "linkedin.com/in/rahul-kasturiya-796910363": {
       "total": 44,
-      "completed": 27
+      "completed": 30
     },
     "daas.primuez.in": {
       "total": 54,
@@ -32,6 +32,39 @@
     }
   },
   "recentGenerations": [
+    {
+      "keyword": "rahul kasturiya lead automation engineer portfolio primuez",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-28T00:01:22.497Z",
+      "filePath": "linkedin/2026-12-28-rahul-kasturiya-lead-automation-engineer-portfolio-primuez.md",
+      "wordCount": 635,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "triple oracle ai certified architect rahul kasturiya",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-28T00:01:22.496Z",
+      "filePath": "linkedin/2026-12-28-triple-oracle-ai-certified-architect-rahul-kasturiya.md",
+      "wordCount": 683,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "rahul kasturiya autonomous workflow engineering case studies",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-28T00:01:22.495Z",
+      "filePath": "linkedin/2026-12-28-rahul-kasturiya-autonomous-workflow-engineering-case-studies.md",
+      "wordCount": 688,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
     {
       "keyword": "connect with rahul kasturiya ai engineer linkedin",
       "app": "linkedin.com/in/rahul-kasturiya-796910363",
@@ -86,60 +119,9 @@
       "wordCount": 656,
       "geoOptimized": true,
       "aeoOptimized": true
-    },
-    {
-      "keyword": "rahul kasturiya ibm cybersecurity specialist verified credentials",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-26T00:05:07.924Z",
-      "filePath": "linkedin/2026-12-26-rahul-kasturiya-ibm-cybersecurity-specialist-verified-credentials.md",
-      "wordCount": 681,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "rahul kasturiya oracle certified generative ai professional",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-25T00:05:33.368Z",
-      "filePath": "linkedin/2026-12-25-rahul-kasturiya-oracle-certified-generative-ai-professional.md",
-      "wordCount": 650,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "hire senior n8n developer rahul kasturiya",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-25T00:05:33.367Z",
-      "filePath": "linkedin/2026-12-25-hire-senior-n8n-developer-rahul-kasturiya.md",
-      "wordCount": 662,
-      "geoOptimized": true,
-      "aeoOptimized": true
     }
   ],
   "upcomingQueue": [
-    {
-      "keyword": "rahul kasturiya autonomous workflow engineering case studies",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "triple oracle ai certified architect rahul kasturiya",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "rahul kasturiya lead automation engineer portfolio primuez",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
     {
       "keyword": "hire rahul kasturiya freelance enterprise ai consultant",
       "app": "linkedin.com/in/rahul-kasturiya-796910363",
@@ -166,6 +148,24 @@
     },
     {
       "keyword": "rahul kasturiya linkedin recommendations and client reviews",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "hire remote ai automation engineer rahul kasturiya",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "rahul kasturiya autonomous lead generation systems builder",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "rahul kasturiya inktwin and primuezsure founder",
       "app": "linkedin.com/in/rahul-kasturiya-796910363",
       "generated": false,
       "addedAt": "2026-10-11T04:43:08.862992+00:00"
