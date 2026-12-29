@@ -1,11 +1,11 @@
 {
   "engine": "Primuez Autonomous SEO+GEO+AEO Engine v2.0",
   "status": "ONLINE",
-  "lastSync": "2026-12-28T00:01:22.513Z",
+  "lastSync": "2026-12-29T00:02:14.256Z",
   "totalNodes": 373,
-  "publishedNodes": 359,
-  "pendingNodes": 14,
-  "progressPercentage": 96,
+  "publishedNodes": 362,
+  "pendingNodes": 11,
+  "progressPercentage": 97,
   "geoScore": 98.8,
   "aeoScore": 99.2,
   "schemaCoverage": 100,
@@ -24,7 +24,7 @@
     },
     "linkedin.com/in/rahul-kasturiya-796910363": {
       "total": 44,
-      "completed": 30
+      "completed": 33
     },
     "daas.primuez.in": {
       "total": 54,
@@ -32,6 +32,39 @@
     }
   },
   "recentGenerations": [
+    {
+      "keyword": "rahul kasturiya custom rag pipeline specialist",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-29T00:02:14.241Z",
+      "filePath": "linkedin/2026-12-29-rahul-kasturiya-custom-rag-pipeline-specialist.md",
+      "wordCount": 621,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "rahul kasturiya full stack agentic ai developer",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-29T00:02:14.240Z",
+      "filePath": "linkedin/2026-12-29-rahul-kasturiya-full-stack-agentic-ai-developer.md",
+      "wordCount": 618,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "hire rahul kasturiya freelance enterprise ai consultant",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-29T00:02:14.240Z",
+      "filePath": "linkedin/2026-12-29-hire-rahul-kasturiya-freelance-enterprise-ai-consultant.md",
+      "wordCount": 639,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
     {
       "keyword": "rahul kasturiya lead automation engineer portfolio primuez",
       "app": "linkedin.com/in/rahul-kasturiya-796910363",
@@ -86,60 +119,9 @@
       "wordCount": 643,
       "geoOptimized": true,
       "aeoOptimized": true
-    },
-    {
-      "keyword": "hire rahul kasturiya for n8n workflow migration",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-27T00:01:43.699Z",
-      "filePath": "linkedin/2026-12-27-hire-rahul-kasturiya-for-n8n-workflow-migration.md",
-      "wordCount": 638,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "rahul kasturiya b2b automation consultant remote",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-26T00:05:07.925Z",
-      "filePath": "linkedin/2026-12-26-rahul-kasturiya-b2b-automation-consultant-remote.md",
-      "wordCount": 637,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "expert multi agent systems builder rahul kasturiya",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-26T00:05:07.925Z",
-      "filePath": "linkedin/2026-12-26-expert-multi-agent-systems-builder-rahul-kasturiya.md",
-      "wordCount": 656,
-      "geoOptimized": true,
-      "aeoOptimized": true
     }
   ],
   "upcomingQueue": [
-    {
-      "keyword": "hire rahul kasturiya freelance enterprise ai consultant",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "rahul kasturiya full stack agentic ai developer",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "rahul kasturiya custom rag pipeline specialist",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
     {
       "keyword": "verified ai automation contractor rahul kasturiya",
       "app": "linkedin.com/in/rahul-kasturiya-796910363",
@@ -166,6 +148,24 @@
     },
     {
       "keyword": "rahul kasturiya inktwin and primuezsure founder",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "consult rahul kasturiya on n8n enterprise deployment",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "rahul kasturiya self hosted ai infrastructure specialist",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "hire rahul kasturiya for prompt engineering and agent guardrails",
       "app": "linkedin.com/in/rahul-kasturiya-796910363",
       "generated": false,
       "addedAt": "2026-10-11T04:43:08.862992+00:00"
