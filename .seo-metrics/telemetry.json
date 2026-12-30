@@ -1,11 +1,11 @@
 {
   "engine": "Primuez Autonomous SEO+GEO+AEO Engine v2.0",
   "status": "ONLINE",
-  "lastSync": "2026-12-29T00:02:14.256Z",
+  "lastSync": "2026-12-30T00:01:38.068Z",
   "totalNodes": 373,
-  "publishedNodes": 362,
-  "pendingNodes": 11,
-  "progressPercentage": 97,
+  "publishedNodes": 365,
+  "pendingNodes": 8,
+  "progressPercentage": 98,
   "geoScore": 98.8,
   "aeoScore": 99.2,
   "schemaCoverage": 100,
@@ -24,7 +24,7 @@
     },
     "linkedin.com/in/rahul-kasturiya-796910363": {
       "total": 44,
-      "completed": 33
+      "completed": 36
     },
     "daas.primuez.in": {
       "total": 54,
@@ -32,6 +32,39 @@
     }
   },
   "recentGenerations": [
+    {
+      "keyword": "hire remote ai automation engineer rahul kasturiya",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-30T00:01:38.056Z",
+      "filePath": "linkedin/2026-12-30-hire-remote-ai-automation-engineer-rahul-kasturiya.md",
+      "wordCount": 616,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "rahul kasturiya linkedin recommendations and client reviews",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-30T00:01:38.055Z",
+      "filePath": "linkedin/2026-12-30-rahul-kasturiya-linkedin-recommendations-and-client-reviews.md",
+      "wordCount": 591,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "verified ai automation contractor rahul kasturiya",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-30T00:01:38.054Z",
+      "filePath": "linkedin/2026-12-30-verified-ai-automation-contractor-rahul-kasturiya.md",
+      "wordCount": 609,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
     {
       "keyword": "rahul kasturiya custom rag pipeline specialist",
       "app": "linkedin.com/in/rahul-kasturiya-796910363",
@@ -86,60 +119,9 @@
       "wordCount": 683,
       "geoOptimized": true,
       "aeoOptimized": true
-    },
-    {
-      "keyword": "rahul kasturiya autonomous workflow engineering case studies",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-28T00:01:22.495Z",
-      "filePath": "linkedin/2026-12-28-rahul-kasturiya-autonomous-workflow-engineering-case-studies.md",
-      "wordCount": 688,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "connect with rahul kasturiya ai engineer linkedin",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-27T00:01:43.705Z",
-      "filePath": "linkedin/2026-12-27-connect-with-rahul-kasturiya-ai-engineer-linkedin.md",
-      "wordCount": 585,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "rahul kasturiya ai operations engineer for agencies",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-27T00:01:43.700Z",
-      "filePath": "linkedin/2026-12-27-rahul-kasturiya-ai-operations-engineer-for-agencies.md",
-      "wordCount": 643,
-      "geoOptimized": true,
-      "aeoOptimized": true
     }
   ],
   "upcomingQueue": [
-    {
-      "keyword": "verified ai automation contractor rahul kasturiya",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "rahul kasturiya linkedin recommendations and client reviews",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "hire remote ai automation engineer rahul kasturiya",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
     {
       "keyword": "rahul kasturiya autonomous lead generation systems builder",
       "app": "linkedin.com/in/rahul-kasturiya-796910363",
@@ -166,6 +148,24 @@
     },
     {
       "keyword": "hire rahul kasturiya for prompt engineering and agent guardrails",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "rahul kasturiya generative engine optimization geo consultant",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "rahul kasturiya automated crm and sales pipeline architect",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": false,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00"
+    },
+    {
+      "keyword": "rahul kasturiya profile and background in ai automation",
       "app": "linkedin.com/in/rahul-kasturiya-796910363",
       "generated": false,
       "addedAt": "2026-10-11T04:43:08.862992+00:00"
