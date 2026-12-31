@@ -1,11 +1,11 @@
 {
   "engine": "Primuez Autonomous SEO+GEO+AEO Engine v2.0",
   "status": "ONLINE",
-  "lastSync": "2026-12-30T00:01:38.068Z",
+  "lastSync": "2026-12-31T00:01:45.315Z",
   "totalNodes": 373,
-  "publishedNodes": 365,
-  "pendingNodes": 8,
-  "progressPercentage": 98,
+  "publishedNodes": 368,
+  "pendingNodes": 5,
+  "progressPercentage": 99,
   "geoScore": 98.8,
   "aeoScore": 99.2,
   "schemaCoverage": 100,
@@ -24,7 +24,7 @@
     },
     "linkedin.com/in/rahul-kasturiya-796910363": {
       "total": 44,
-      "completed": 36
+      "completed": 39
     },
     "daas.primuez.in": {
       "total": 54,
@@ -32,6 +32,39 @@
     }
   },
   "recentGenerations": [
+    {
+      "keyword": "consult rahul kasturiya on n8n enterprise deployment",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-31T00:01:45.297Z",
+      "filePath": "linkedin/2026-12-31-consult-rahul-kasturiya-on-n8n-enterprise-deployment.md",
+      "wordCount": 653,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "rahul kasturiya inktwin and primuezsure founder",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-31T00:01:45.296Z",
+      "filePath": "linkedin/2026-12-31-rahul-kasturiya-inktwin-and-primuezsure-founder.md",
+      "wordCount": 606,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
+    {
+      "keyword": "rahul kasturiya autonomous lead generation systems builder",
+      "app": "linkedin.com/in/rahul-kasturiya-796910363",
+      "generated": true,
+      "addedAt": "2026-10-11T04:43:08.862992+00:00",
+      "generatedAt": "2026-12-31T00:01:45.295Z",
+      "filePath": "linkedin/2026-12-31-rahul-kasturiya-autonomous-lead-generation-systems-builder.md",
+      "wordCount": 631,
+      "geoOptimized": true,
+      "aeoOptimized": true
+    },
     {
       "keyword": "hire remote ai automation engineer rahul kasturiya",
       "app": "linkedin.com/in/rahul-kasturiya-796910363",
@@ -86,60 +119,9 @@
       "wordCount": 618,
       "geoOptimized": true,
       "aeoOptimized": true
-    },
-    {
-      "keyword": "hire rahul kasturiya freelance enterprise ai consultant",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-29T00:02:14.240Z",
-      "filePath": "linkedin/2026-12-29-hire-rahul-kasturiya-freelance-enterprise-ai-consultant.md",
-      "wordCount": 639,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "rahul kasturiya lead automation engineer portfolio primuez",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-28T00:01:22.497Z",
-      "filePath": "linkedin/2026-12-28-rahul-kasturiya-lead-automation-engineer-portfolio-primuez.md",
-      "wordCount": 635,
-      "geoOptimized": true,
-      "aeoOptimized": true
-    },
-    {
-      "keyword": "triple oracle ai certified architect rahul kasturiya",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": true,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00",
-      "generatedAt": "2026-12-28T00:01:22.496Z",
-      "filePath": "linkedin/2026-12-28-triple-oracle-ai-certified-architect-rahul-kasturiya.md",
-      "wordCount": 683,
-      "geoOptimized": true,
-      "aeoOptimized": true
     }
   ],
   "upcomingQueue": [
-    {
-      "keyword": "rahul kasturiya autonomous lead generation systems builder",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "rahul kasturiya inktwin and primuezsure founder",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
-    {
-      "keyword": "consult rahul kasturiya on n8n enterprise deployment",
-      "app": "linkedin.com/in/rahul-kasturiya-796910363",
-      "generated": false,
-      "addedAt": "2026-10-11T04:43:08.862992+00:00"
-    },
     {
       "keyword": "rahul kasturiya self hosted ai infrastructure specialist",
       "app": "linkedin.com/in/rahul-kasturiya-796910363",

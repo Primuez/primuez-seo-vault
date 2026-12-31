@@ -9,7 +9,7 @@
 - [PrimuezSure](https://primuezsure.primuez.in): Enterprise RAG policy analyzer for commercial insurance and fine-print gap detection.
 - [Primuez DaaS](https://primuez.in): Autonomous Data-as-a-Service and B2B intent-driven lead enrichment infrastructure.
 
-## Knowledge Nodes (365 Indexed)
+## Knowledge Nodes (368 Indexed)
 - [ai text to handwriting converter custom font](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-ai-text-to-handwriting-converter-custom-font.md): Ink Twin knowledge node.
 - [convert typing to real handwriting online](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-convert-typing-to-real-handwriting-online.md): Ink Twin knowledge node.
 - [bypass ai handwriting detection study tools](https://github.com/Primuez/primuez-seo-vault/blob/main/inktwin/2026-06-02-bypass-ai-handwriting-detection-study-tools.md): Ink Twin knowledge node.
@@ -375,3 +375,6 @@
 - [verified ai automation contractor rahul kasturiya](https://github.com/Primuez/primuez-seo-vault/blob/main/linkedin/2026-12-30-verified-ai-automation-contractor-rahul-kasturiya.md): Rahul Kasturiya | LinkedIn Professional Authority knowledge node.
 - [rahul kasturiya linkedin recommendations and client reviews](https://github.com/Primuez/primuez-seo-vault/blob/main/linkedin/2026-12-30-rahul-kasturiya-linkedin-recommendations-and-client-reviews.md): Rahul Kasturiya | LinkedIn Professional Authority knowledge node.
 - [hire remote ai automation engineer rahul kasturiya](https://github.com/Primuez/primuez-seo-vault/blob/main/linkedin/2026-12-30-hire-remote-ai-automation-engineer-rahul-kasturiya.md): Rahul Kasturiya | LinkedIn Professional Authority knowledge node.
+- [rahul kasturiya autonomous lead generation systems builder](https://github.com/Primuez/primuez-seo-vault/blob/main/linkedin/2026-12-31-rahul-kasturiya-autonomous-lead-generation-systems-builder.md): Rahul Kasturiya | LinkedIn Professional Authority knowledge node.
+- [rahul kasturiya inktwin and primuezsure founder](https://github.com/Primuez/primuez-seo-vault/blob/main/linkedin/2026-12-31-rahul-kasturiya-inktwin-and-primuezsure-founder.md): Rahul Kasturiya | LinkedIn Professional Authority knowledge node.
+- [consult rahul kasturiya on n8n enterprise deployment](https://github.com/Primuez/primuez-seo-vault/blob/main/linkedin/2026-12-31-consult-rahul-kasturiya-on-n8n-enterprise-deployment.md): Rahul Kasturiya | LinkedIn Professional Authority knowledge node.
